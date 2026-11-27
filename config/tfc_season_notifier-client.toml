@@ -8,7 +8,7 @@
 	#Show additional notification on world join (default: true)
 	on_join_message = true
 	#Use game language for titles and subtitles. Use false to use custom messages defined in months section (default: true)
-	game_lang = false
+	game_lang = true
 
 #Style settings
 [style]
@@ -36,48 +36,6 @@
 		enabled = true
 		#Color for month title. Use INHERIT to use default title color (default: INHERIT)
 		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
-		title_color = "GOLD"
-		#Color for month subtitle. Use INHERIT to use default subtitle color (default: INHERIT)
-		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
-		subtitle_color = "INHERIT"
-		#Custom month title message
-		custom_title = "October"
-		#Custom month subtitle message
-		custom_subtitle = "Autumn harvest continues."
-
-	[months.february]
-		#Enable notification for February
-		enabled = true
-		#Color for month title. Use INHERIT to use default title color (default: INHERIT)
-		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
-		title_color = "GOLD"
-		#Color for month subtitle. Use INHERIT to use default subtitle color (default: INHERIT)
-		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
-		subtitle_color = "INHERIT"
-		#Custom month title message
-		custom_title = "November"
-		#Custom month subtitle message
-		custom_subtitle = "Finish harvesting and prepare."
-
-	[months.march]
-		#Enable notification for March
-		enabled = true
-		#Color for month title. Use INHERIT to use default title color (default: INHERIT)
-		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
-		title_color = "AQUA"
-		#Color for month subtitle. Use INHERIT to use default subtitle color (default: INHERIT)
-		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
-		subtitle_color = "INHERIT"
-		#Custom month title message
-		custom_title = "December"
-		#Custom month subtitle message
-		custom_subtitle = "Winter is here. Stay warm!"
-
-	[months.april]
-		#Enable notification for April
-		enabled = true
-		#Color for month title. Use INHERIT to use default title color (default: INHERIT)
-		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
 		title_color = "AQUA"
 		#Color for month subtitle. Use INHERIT to use default subtitle color (default: INHERIT)
 		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
@@ -85,10 +43,10 @@
 		#Custom month title message
 		custom_title = "January"
 		#Custom month subtitle message
-		custom_subtitle = "Mid-winter. Rely on reserves."
+		custom_subtitle = "January is here!"
 
-	[months.may]
-		#Enable notification for May
+	[months.february]
+		#Enable notification for February
 		enabled = true
 		#Color for month title. Use INHERIT to use default title color (default: INHERIT)
 		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
@@ -99,10 +57,10 @@
 		#Custom month title message
 		custom_title = "February"
 		#Custom month subtitle message
-		custom_subtitle = "Late winter. Spring is near."
+		custom_subtitle = "February is here!"
 
-	[months.june]
-		#Enable notification for June
+	[months.march]
+		#Enable notification for March
 		enabled = true
 		#Color for month title. Use INHERIT to use default title color (default: INHERIT)
 		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
@@ -113,10 +71,10 @@
 		#Custom month title message
 		custom_title = "March"
 		#Custom month subtitle message
-		custom_subtitle = "Spring begins. Time to plant."
+		custom_subtitle = "March is here!"
 
-	[months.july]
-		#Enable notification for July
+	[months.april]
+		#Enable notification for April
 		enabled = true
 		#Color for month title. Use INHERIT to use default title color (default: INHERIT)
 		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
@@ -127,10 +85,10 @@
 		#Custom month title message
 		custom_title = "April"
 		#Custom month subtitle message
-		custom_subtitle = "Sow seeds and nurture plants."
+		custom_subtitle = "April is here!"
 
-	[months.august]
-		#Enable notification for August
+	[months.may]
+		#Enable notification for May
 		enabled = true
 		#Color for month title. Use INHERIT to use default title color (default: INHERIT)
 		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
@@ -141,10 +99,10 @@
 		#Custom month title message
 		custom_title = "May"
 		#Custom month subtitle message
-		custom_subtitle = "Crops are growing strong."
+		custom_subtitle = "May is here!"
 
-	[months.september]
-		#Enable notification for September
+	[months.june]
+		#Enable notification for June
 		enabled = true
 		#Color for month title. Use INHERIT to use default title color (default: INHERIT)
 		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
@@ -155,10 +113,10 @@
 		#Custom month title message
 		custom_title = "June"
 		#Custom month subtitle message
-		custom_subtitle = "Summer starts. Maintain your farm."
+		custom_subtitle = "June is here!"
 
-	[months.october]
-		#Enable notification for October
+	[months.july]
+		#Enable notification for July
 		enabled = true
 		#Color for month title. Use INHERIT to use default title color (default: INHERIT)
 		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
@@ -169,10 +127,10 @@
 		#Custom month title message
 		custom_title = "July"
 		#Custom month subtitle message
-		custom_subtitle = "Mid-summer heat and harvests."
+		custom_subtitle = "July is here!"
 
-	[months.november]
-		#Enable notification for November
+	[months.august]
+		#Enable notification for August
 		enabled = true
 		#Color for month title. Use INHERIT to use default title color (default: INHERIT)
 		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
@@ -183,10 +141,10 @@
 		#Custom month title message
 		custom_title = "August"
 		#Custom month subtitle message
-		custom_subtitle = "Late summer. Peak harvest time."
+		custom_subtitle = "August is here!"
 
-	[months.december]
-		#Enable notification for December
+	[months.september]
+		#Enable notification for September
 		enabled = true
 		#Color for month title. Use INHERIT to use default title color (default: INHERIT)
 		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
@@ -197,5 +155,47 @@
 		#Custom month title message
 		custom_title = "September"
 		#Custom month subtitle message
-		custom_subtitle = "Prepare food storage."
+		custom_subtitle = "September is here!"
+
+	[months.october]
+		#Enable notification for October
+		enabled = true
+		#Color for month title. Use INHERIT to use default title color (default: INHERIT)
+		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+		title_color = "GOLD"
+		#Color for month subtitle. Use INHERIT to use default subtitle color (default: INHERIT)
+		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+		subtitle_color = "INHERIT"
+		#Custom month title message
+		custom_title = "October"
+		#Custom month subtitle message
+		custom_subtitle = "October is here!"
+
+	[months.november]
+		#Enable notification for November
+		enabled = true
+		#Color for month title. Use INHERIT to use default title color (default: INHERIT)
+		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+		title_color = "GOLD"
+		#Color for month subtitle. Use INHERIT to use default subtitle color (default: INHERIT)
+		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+		subtitle_color = "INHERIT"
+		#Custom month title message
+		custom_title = "November"
+		#Custom month subtitle message
+		custom_subtitle = "November is here!"
+
+	[months.december]
+		#Enable notification for December
+		enabled = true
+		#Color for month title. Use INHERIT to use default title color (default: INHERIT)
+		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+		title_color = "AQUA"
+		#Color for month subtitle. Use INHERIT to use default subtitle color (default: INHERIT)
+		#Allowed Values: INHERIT, BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+		subtitle_color = "INHERIT"
+		#Custom month title message
+		custom_title = "December"
+		#Custom month subtitle message
+		custom_subtitle = "December is here!"
 

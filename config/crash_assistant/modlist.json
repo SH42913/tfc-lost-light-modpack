@@ -29,21 +29,21 @@
     "curseForgeHash": 3783017455,
     "modrinthHash": "62b41b7d5238ed77f7cffa7f7e87ce8175a5ff97"
   },
-  "AdvancedCoreInfo-forge-1.20.1-1.5.0.jar": {
-    "jarName": "AdvancedCoreInfo-forge-1.20.1-1.5.0.jar",
+  "AdvancedCoreInfo-forge-1.20.1-1.6.0.jar": {
+    "jarName": "AdvancedCoreInfo-forge-1.20.1-1.6.0.jar",
     "modId": "aci",
     "name": "AdvancedCoreInfo",
-    "version": "1.5.0",
-    "curseForgeHash": 2476222543,
-    "modrinthHash": "e5f2fc98333fe203b06ee089f9afe351c2667dab"
+    "version": "1.6.0",
+    "curseForgeHash": 1576995825,
+    "modrinthHash": "de52d91e78d17ca443170f3d454bb7710e835099"
   },
-  "AdvancedLootInfo-forge-1.20.1-2.5.0.jar": {
-    "jarName": "AdvancedLootInfo-forge-1.20.1-2.5.0.jar",
+  "AdvancedLootInfo-forge-1.20.1-2.6.0.jar": {
+    "jarName": "AdvancedLootInfo-forge-1.20.1-2.6.0.jar",
     "modId": "ali",
     "name": "AdvancedLootInfo",
-    "version": "2.5.0",
-    "curseForgeHash": 251369818,
-    "modrinthHash": "0d090579cfd1385e17823ddd4fac1829e9116706"
+    "version": "2.6.0",
+    "curseForgeHash": 935213622,
+    "modrinthHash": "bda582ac4ed71569e2f3c914c538b97ab5b31e47"
   },
   "AdvancementPlaques-1.20.1-forge-1.6.9.jar": {
     "jarName": "AdvancementPlaques-1.20.1-forge-1.6.9.jar",
@@ -53,13 +53,13 @@
     "curseForgeHash": 3976605015,
     "modrinthHash": "6e7b01db61f9646977bd06e9d85492a667d4a8bd"
   },
-  "afc-1.0.23-1.20.1.jar": {
-    "jarName": "afc-1.0.23-1.20.1.jar",
+  "afc-1.0.24-1.20.1.jar": {
+    "jarName": "afc-1.0.24-1.20.1.jar",
     "modId": "afc",
     "name": "ArborFirmaCraft",
-    "version": "1.0.23-1.20.1",
-    "curseForgeHash": 1136788153,
-    "modrinthHash": "62272e1f492b174d4f222dbd03bdb5078a3b5a2a"
+    "version": "1.0.24-1.20.1",
+    "curseForgeHash": 3407465385,
+    "modrinthHash": "f41509a5db8dcce6f29295651ec873ae96fc1f01"
   },
   "AI-Improvements-1.20-0.5.2.jar": {
     "jarName": "AI-Improvements-1.20-0.5.2.jar",
@@ -141,13 +141,13 @@
     "curseForgeHash": 1078462965,
     "modrinthHash": "f7ba6e761a5c439325c93f6d33b6b3feda3182bd"
   },
-  "BadOptimizations-2.4.1-1.20.1.jar": {
-    "jarName": "BadOptimizations-2.4.1-1.20.1.jar",
+  "BadOptimizations-3.0.1-1.20.1.jar": {
+    "jarName": "BadOptimizations-3.0.1-1.20.1.jar",
     "modId": "badoptimizations",
     "name": "BadOptimizations",
-    "version": "2.4.1",
-    "curseForgeHash": 3405088325,
-    "modrinthHash": "304007dcb0fb15ed1a1bc3771736470dafc5be0f"
+    "version": "3.0.1",
+    "curseForgeHash": 3279841220,
+    "modrinthHash": "959ca433a73c221422109a0dd02fd0a6ec75fd3a"
   },
   "baguettelib-1.20.1-Forge-2.0.7.jar": {
     "jarName": "baguettelib-1.20.1-Forge-2.0.7.jar",
@@ -261,13 +261,13 @@
     "curseForgeHash": 391860123,
     "modrinthHash": "8336aa12271473fa9ef1850215d38627b789de77"
   },
-  "brutalbosses-1.20.1-8.5.jar": {
-    "jarName": "brutalbosses-1.20.1-8.5.jar",
+  "brutalbosses-1.20.1-8.7.jar": {
+    "jarName": "brutalbosses-1.20.1-8.7.jar",
     "modId": "brutalbosses",
     "name": "brutalbosses mod",
-    "version": "1.20.1-8.5",
-    "curseForgeHash": 1777330948,
-    "modrinthHash": "f3f9cb549dd79b7ba5ec933a5bc4b6015ebf0cad"
+    "version": "1.20.1-8.7",
+    "curseForgeHash": 71115210,
+    "modrinthHash": "c2010afd424888137872aab0ec7adf79e7c5fb4a"
   },
   "bsa-1.2.1.jar": {
     "jarName": "bsa-1.2.1.jar",
@@ -277,13 +277,13 @@
     "curseForgeHash": 4280760245,
     "modrinthHash": "87080d764fbcc2ca13ca453a8bd34d356666e4c4"
   },
-  "burnt_basic-1.10.5.3-forge-1.20.1.jar": {
-    "jarName": "burnt_basic-1.10.5.3-forge-1.20.1.jar",
+  "burnt_basic-1.10.5.4-forge-1.20.1.jar": {
+    "jarName": "burnt_basic-1.10.5.4-forge-1.20.1.jar",
     "modId": "burnt",
     "name": "Burnt Basic",
-    "version": "1.10.5.3",
-    "curseForgeHash": 492159203,
-    "modrinthHash": "803d4ba0bf577240714b887ebd7e53e367508e2e"
+    "version": "1.10.5.4",
+    "curseForgeHash": 2316163352,
+    "modrinthHash": "ae600942e61d4b5ef7bdbfb044f04e0431909fcf"
   },
   "c2tfc-1.1.0-1.20.1.jar": {
     "jarName": "c2tfc-1.1.0-1.20.1.jar",
@@ -381,13 +381,13 @@
     "curseForgeHash": 635589968,
     "modrinthHash": "c65d07748acc57ceb45d53b3964368b84f34d54f"
   },
-  "collective-1.20.1-8.87.jar": {
-    "jarName": "collective-1.20.1-8.87.jar",
+  "collective-1.20.1-8.88.jar": {
+    "jarName": "collective-1.20.1-8.88.jar",
     "modId": "collective",
     "name": "Collective",
-    "version": "8.87",
-    "curseForgeHash": 3356942475,
-    "modrinthHash": "1e3dd2e0024baee257f27a671cb11b9fd36f6574"
+    "version": "8.88",
+    "curseForgeHash": 3625614715,
+    "modrinthHash": "8f67948eaed0744bbc3731fab8d024c0445dc2d1"
   },
   "configured-forge-1.20.1-2.2.3.jar": {
     "jarName": "configured-forge-1.20.1-2.2.3.jar",
@@ -706,13 +706,13 @@
     "curseForgeHash": 834094712,
     "modrinthHash": "f11443ef3371fa790eb33cba1a517638a3afcb07"
   },
-  "elytratrims-forge-3.10.0+1.20.1.jar": {
-    "jarName": "elytratrims-forge-3.10.0+1.20.1.jar",
+  "elytratrims-forge-3.10.1-1.20.1.jar": {
+    "jarName": "elytratrims-forge-3.10.1-1.20.1.jar",
     "modId": "elytratrims",
     "name": "Elytra Trims",
-    "version": "3.10.0",
-    "curseForgeHash": 28468557,
-    "modrinthHash": "e04b441b3fd8789bf69eb82eae6c24e9aabc8075"
+    "version": "3.10.1",
+    "curseForgeHash": 3764316273,
+    "modrinthHash": "a93b97d378848ef1c29ef52dad0d1ef0c6e21302"
   },
   "embeddium-0.3.31+mc1.20.1.jar": {
     "jarName": "embeddium-0.3.31+mc1.20.1.jar",
@@ -786,13 +786,13 @@
     "curseForgeHash": 3891498463,
     "modrinthHash": "5a331e97045010b4851e7fc0fb8ac5184c6adcf7"
   },
-  "entityculling-forge-1.12.1-mc1.20.1.jar": {
-    "jarName": "entityculling-forge-1.12.1-mc1.20.1.jar",
+  "entityculling-forge-1.12.2-mc1.20.1.jar": {
+    "jarName": "entityculling-forge-1.12.2-mc1.20.1.jar",
     "modId": "entityculling",
     "name": "EntityCulling",
-    "version": "1.12.1",
-    "curseForgeHash": 1321029288,
-    "modrinthHash": "571a91dc42a266a70e44b6b459f996a0f7876c29"
+    "version": "1.12.2",
+    "curseForgeHash": 1669474373,
+    "modrinthHash": "f8f6564ad5a3861fbf6751438e8fd830c3da88d9"
   },
   "epic-knights-1.20.1-forge-10.15.jar": {
     "jarName": "epic-knights-1.20.1-forge-10.15.jar",
@@ -882,13 +882,13 @@
     "curseForgeHash": 1473382339,
     "modrinthHash": "3a3180f5fc9d1209ca0ad69084afe8ee42ba44d6"
   },
-  "fastchunkgen-0.44-all.jar": {
-    "jarName": "fastchunkgen-0.44-all.jar",
+  "fastchunkgen-0.45-all.jar": {
+    "jarName": "fastchunkgen-0.45-all.jar",
     "modId": "fastchunkgen",
     "name": "FastChunkGen",
-    "version": "0.44",
-    "curseForgeHash": 9957568,
-    "modrinthHash": "fcd642d6af04a43e985ac635b8a2debc08c29ba5"
+    "version": "0.45",
+    "curseForgeHash": 1909351141,
+    "modrinthHash": "67729ad656b2cd9bfd6f113c15516de5f1de299a"
   },
   "FastFurnace-1.20.1-8.0.2.jar": {
     "jarName": "FastFurnace-1.20.1-8.0.2.jar",
@@ -1082,13 +1082,13 @@
     "curseForgeHash": 1917571519,
     "modrinthHash": "d4cc9e69776c2955bfb688d57ad691bfd6cd3347"
   },
-  "geckolib-forge-1.20.1-4.8.5.jar": {
-    "jarName": "geckolib-forge-1.20.1-4.8.5.jar",
+  "geckolib-forge-1.20.1-4.8.6.jar": {
+    "jarName": "geckolib-forge-1.20.1-4.8.6.jar",
     "modId": "geckolib",
     "name": "GeckoLib 4",
-    "version": "4.8.5",
-    "curseForgeHash": 2679385256,
-    "modrinthHash": "a117dc87ce46a5ea0da0f549199d2e80e81a26fe"
+    "version": "4.8.6",
+    "curseForgeHash": 3667957157,
+    "modrinthHash": "ca68c29d37e658d25e4281194b2b94d980268d89"
   },
   "gnetum-2.5.2-1.20.1-forge.jar": {
     "jarName": "gnetum-2.5.2-1.20.1-forge.jar",
@@ -1218,13 +1218,13 @@
     "curseForgeHash": 220541488,
     "modrinthHash": "9eacd407b7dea636d375dc47335d92f616484ea2"
   },
-  "immersive_optimization-forge-1.20.1-0.2.0.jar": {
-    "jarName": "immersive_optimization-forge-1.20.1-0.2.0.jar",
+  "immersive_optimization-forge-1.20.1-0.3.0.jar": {
+    "jarName": "immersive_optimization-forge-1.20.1-0.3.0.jar",
     "modId": "immersive_optimization",
     "name": "Immersive Optimization",
-    "version": "0.2.0",
-    "curseForgeHash": 1383218248,
-    "modrinthHash": "d67ed8b1e1616349e486537a7f71e03353c0cdfd"
+    "version": "0.3.0",
+    "curseForgeHash": 146105139,
+    "modrinthHash": "da5f2c86ffbf02cf6cb42b3b4d1766909d3e24af"
   },
   "improved-village-placement-1.1.2.jar": {
     "jarName": "improved-village-placement-1.1.2.jar",
@@ -1354,15 +1354,15 @@
     "curseForgeHash": 428034488,
     "modrinthHash": "b274c46b7d3400de16b9d0c5bdf109a11171b969"
   },
-  "kotlinforforge-4.12.0-all.jar": {
-    "jarName": "kotlinforforge-4.12.0-all.jar",
-    "curseForgeHash": 2392977662,
-    "modrinthHash": "962fdb760409d6d71cbf079235f1ca94e3863a22"
+  "kotlinforforge-4.13.0-all.jar": {
+    "jarName": "kotlinforforge-4.13.0-all.jar",
+    "curseForgeHash": 3906149789,
+    "modrinthHash": "f751c96d858698ddf944cdf45badd0065ddf7e8d"
   },
-  "KotlinLangForge-kff-compat-2.20.0-k2.4.21-2.0-forge.jar": {
-    "jarName": "KotlinLangForge-kff-compat-2.20.0-k2.4.21-2.0-forge.jar",
-    "curseForgeHash": 2757926091,
-    "modrinthHash": "e35ef27a9c0110afee73161a3c2b44f8f65195af"
+  "KotlinLangForge-kff-compat-2.20.1-k2.4.21-2.0-forge.jar": {
+    "jarName": "KotlinLangForge-kff-compat-2.20.1-k2.4.21-2.0-forge.jar",
+    "curseForgeHash": 427526942,
+    "modrinthHash": "18b76a4d19ae302010f2b1f26e94d4e94986ddbd"
   },
   "kubejs-create-forge-2001.3.0-build.8.jar": {
     "jarName": "kubejs-create-forge-2001.3.0-build.8.jar",
@@ -1572,13 +1572,13 @@
     "curseForgeHash": 3993116548,
     "modrinthHash": "5bdda0781bf9dfb5f992a7aa2bee64d5d3fe0b84"
   },
-  "modernfix-forge-5.28.0-mc1.20.1.jar": {
-    "jarName": "modernfix-forge-5.28.0-mc1.20.1.jar",
+  "modernfix-forge-5.28.9-mc1.20.1.jar": {
+    "jarName": "modernfix-forge-5.28.9-mc1.20.1.jar",
     "modId": "modernfix",
     "name": "ModernFix",
-    "version": "5.28.0+mc1.20.1",
-    "curseForgeHash": 1645880539,
-    "modrinthHash": "252d5cd8ce7f96cfdf26585ef532c7a5a8b7bdc2"
+    "version": "5.28.9+mc1.20.1",
+    "curseForgeHash": 3549882755,
+    "modrinthHash": "3bc9424f39067142bea6852c33cd6e88d8e9adf9"
   },
   "moonlight-1.20-2.16.39-forge.jar": {
     "jarName": "moonlight-1.20-2.16.39-forge.jar",
@@ -1827,13 +1827,13 @@
     "curseForgeHash": 3260500527,
     "modrinthHash": "f2fb38516941ac4193282af35bc2182ca98b17f5"
   },
-  "puffish_attributes-0.8.2-1.20-forge.jar": {
-    "jarName": "puffish_attributes-0.8.2-1.20-forge.jar",
+  "puffish_attributes-0.8.4-1.20-forge.jar": {
+    "jarName": "puffish_attributes-0.8.4-1.20-forge.jar",
     "modId": "puffish_attributes",
     "name": "Pufferfish\u0027s Attributes",
-    "version": "0.8.2",
-    "curseForgeHash": 4100785731,
-    "modrinthHash": "c6ff07c4ee3111b480fee577cb98c3671cf063b8"
+    "version": "0.8.4",
+    "curseForgeHash": 3526586543,
+    "modrinthHash": "cb70611a5314400fd95721ee1bf67442cb817161"
   },
   "puffish_skills-0.19.2-1.20-forge.jar": {
     "jarName": "puffish_skills-0.19.2-1.20-forge.jar",
@@ -1939,13 +1939,13 @@
     "curseForgeHash": 63148815,
     "modrinthHash": "d9e70093d6ac1b70823c48bf2742a9313c8a2989"
   },
-  "rnr-0.2.6-1.20.1.jar": {
-    "jarName": "rnr-0.2.6-1.20.1.jar",
+  "rnr-0.2.7-1.20.1.jar": {
+    "jarName": "rnr-0.2.7-1.20.1.jar",
     "modId": "rnr",
     "name": "Roads and Roofs TFC",
-    "version": "0.2.6-1.20.1",
-    "curseForgeHash": 2595099733,
-    "modrinthHash": "77b6b468621ce31b3cd0ad2f36adb97b1445e29a"
+    "version": "0.2.7-1.20.1",
+    "curseForgeHash": 897827679,
+    "modrinthHash": "fa6d0f7bd49f6877010eb3744233afe77fd66cf6"
   },
   "rnr-concrete-flow-1.20.1-1.0.0.jar": {
     "jarName": "rnr-concrete-flow-1.20.1-1.0.0.jar",
@@ -2267,13 +2267,13 @@
     "curseForgeHash": 1539535438,
     "modrinthHash": "8530887ae3f0ff1285c202f2d40cf7902b1e694b"
   },
-  "tfc_curios_weight-1.0.1-1.20.1.jar": {
-    "jarName": "tfc_curios_weight-1.0.1-1.20.1.jar",
+  "tfc_curios_weight-1.0.2-1.20.1.jar": {
+    "jarName": "tfc_curios_weight-1.0.2-1.20.1.jar",
     "modId": "tfc_curios_weight",
     "name": "TFC Curios Weight",
-    "version": "1.0.1+1.20.1",
-    "curseForgeHash": 4106875713,
-    "modrinthHash": "0b27335183664dbfe9dd368de9e7ed01e8115f6d"
+    "version": "1.0.2+1.20.1",
+    "curseForgeHash": 896254624,
+    "modrinthHash": "071308f599c8554c77131953d20926d4e65a9795"
   },
   "tfc_derbys_spindles-1.1.jar": {
     "jarName": "tfc_derbys_spindles-1.1.jar",
@@ -2331,13 +2331,13 @@
     "curseForgeHash": 301500460,
     "modrinthHash": "a3759bcb6545195e680121c145608eeefc70a18a"
   },
-  "tfc_season_notifier-1.20.1-1.1.1.jar": {
-    "jarName": "tfc_season_notifier-1.20.1-1.1.1.jar",
+  "tfc_season_notifier-1.20.1-1.2.0.jar": {
+    "jarName": "tfc_season_notifier-1.20.1-1.2.0.jar",
     "modId": "tfc_season_notifier",
     "name": "TFC Season Notifier",
-    "version": "1.20.1-1.1.1",
-    "curseForgeHash": 1525047769,
-    "modrinthHash": "ac36e1f8ba160cbc805e3b166f79aff809589585"
+    "version": "1.20.1-1.2.0",
+    "curseForgeHash": 3410688580,
+    "modrinthHash": "28a44c13ed5b2c89816a167ea222c2e728c320eb"
   },
   "tfc_spirits-forge-1.20.1-1.1.0.jar": {
     "jarName": "tfc_spirits-forge-1.20.1-1.1.0.jar",
@@ -2443,13 +2443,13 @@
     "curseForgeHash": 1389508542,
     "modrinthHash": "a278be536124cacc6c33db9e5afd7ffe9947921a"
   },
-  "TFCFoodCompat-1.20.1-1.3.0.jar": {
-    "jarName": "TFCFoodCompat-1.20.1-1.3.0.jar",
+  "TFCFoodCompat-1.20.1-1.3.1.jar": {
+    "jarName": "TFCFoodCompat-1.20.1-1.3.1.jar",
     "modId": "tfc_food_compat",
     "name": "TFC Food Processing Compat",
-    "version": "1.3.0",
-    "curseForgeHash": 2498079366,
-    "modrinthHash": "1b452f02fa0155a56c48791e7b41d1bf6bfcb6c4"
+    "version": "1.3.1",
+    "curseForgeHash": 2860501509,
+    "modrinthHash": "569d766faff7cb4a04e1f1e46276a630313d991d"
   },
   "TFCGyres-OreHints-2.4.jar": {
     "jarName": "TFCGyres-OreHints-2.4.jar",
@@ -2563,13 +2563,13 @@
     "curseForgeHash": 2041389298,
     "modrinthHash": "033d62395ecf7939f82e5a69ef53cf62ad1afb7f"
   },
-  "tooltipoverhaul-forge-1.20.1-2.1.0.jar": {
-    "jarName": "tooltipoverhaul-forge-1.20.1-2.1.0.jar",
+  "tooltipoverhaul-forge-1.20.1-2.1.1.jar": {
+    "jarName": "tooltipoverhaul-forge-1.20.1-2.1.1.jar",
     "modId": "tooltipoverhaul",
     "name": "Tooltip Overhaul",
-    "version": "2.1.0",
-    "curseForgeHash": 478245198,
-    "modrinthHash": "a38a2ddf22ca2b325da3ddd2932ea9dc69781358"
+    "version": "2.1.1",
+    "curseForgeHash": 1950240677,
+    "modrinthHash": "2c87f493b19458d2528efa9e480dc3d734682ad6"
   },
   "TravelersTitles-1.20-Forge-4.0.2.jar": {
     "jarName": "TravelersTitles-1.20-Forge-4.0.2.jar",
