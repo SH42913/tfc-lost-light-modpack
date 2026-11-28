@@ -1,0 +1,53 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "primitive_creatures:tfc",
+      "required": false
+    },
+    {
+      "id": "primitive_creatures:golem_2",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:ferrous_wroughtnaut",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:grottol",
+      "required": false
+    },
+    {
+      "id": "valarian_conquest:valarian_cannon",
+      "required": false
+    },
+    {
+      "id": "valarian_conquest:caladrian_cannon",
+      "required": false
+    },
+    {
+      "id": "valarian_conquest:captured_valarian_cannon",
+      "required": false
+    },
+    {
+      "id": "valarian_conquest:catapult",
+      "required": false
+    },
+    {
+      "id": "valarian_conquest:battering_ram",
+      "required": false
+    },
+    {
+      "id": "valarian_conquest:carriage",
+      "required": false
+    },
+    {
+      "id": "realmrpg_balloons:treasure_balloon",
+      "required": false
+    },
+    {
+      "id": "supplementaries:hat_stand",
+      "required": false
+    }
+  ]
+}

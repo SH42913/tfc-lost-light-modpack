@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "gravestone:player_ghost",
+      "required": false
+    },
+    {
+      "id": "tfc_spirits:tall_shade",
+      "required": false
+    },
+    {
+      "id": "tfc_spirits:short_shade",
+      "required": false
+    },
+    {
+      "id": "tfc_spirits:hungry_shade",
+      "required": false
+    },
+    {
+      "id": "tfc_spirits:creeping_shade",
+      "required": false
+    },
+    {
+      "id": "tfc_spirits:plague_shade",
+      "required": false
+    },
+    {
+      "id": "tfc_spirits:wisp",
+      "required": false
+    },
+    {
+      "id": "tfc_spirits:constellation",
+      "required": false
+    }
+  ]
+}

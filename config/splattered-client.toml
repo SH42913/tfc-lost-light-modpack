@@ -1,0 +1,11 @@
+#Off removes every gore effect: blood, stains, wounds and gibs
+enabled = true
+#Halves gore particle counts and skips the costliest effects
+reducedVisuals = false
+#Some blood on hits and the floor, but no gibs, pools, trails or wounds on mobs
+mild = false
+#Keep blood stains and gibs that lie still on the graphics card and only rebuild them when they change, instead of every frame. Turn off if gore on the ground ever looks wrong with a shader pack
+cachedGore = true
+#Entities that never bleed. Entity IDs like "minecraft:zombie", or "modid:*" for a whole mod
+blacklist = []
+

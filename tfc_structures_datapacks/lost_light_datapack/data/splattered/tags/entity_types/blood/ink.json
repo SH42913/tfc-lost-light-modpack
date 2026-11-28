@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "tfc:squid",
+      "required": false
+    },
+    {
+      "id": "primitive_creatures:musselwarden",
+      "required": false
+    }
+  ]
+}

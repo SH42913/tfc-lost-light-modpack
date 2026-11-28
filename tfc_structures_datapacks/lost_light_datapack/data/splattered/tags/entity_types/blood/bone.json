@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:skeleton_horse",
+    {
+      "id": "mca:grim_reaper",
+      "required": false
+    },
+    {
+      "id": "tfc_spirits:revenant",
+      "required": false
+    },
+    {
+      "id": "tfc_spirits:revenant_corpse",
+      "required": false
+    }
+  ]
+}

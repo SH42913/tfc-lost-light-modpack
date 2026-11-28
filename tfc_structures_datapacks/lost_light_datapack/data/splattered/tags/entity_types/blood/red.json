@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "primitive_creatures:idolater_",
+      "required": false
+    },
+    {
+      "id": "tfc_spirits:hunchback_troll",
+      "required": false
+    },
+    {
+      "id": "tfc_spirits:mage_troll",
+      "required": false
+    }
+  ]
+}

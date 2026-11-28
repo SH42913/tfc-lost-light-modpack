@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "tfc:octopoteuthis",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:lantern",
+      "required": false
+    }
+  ]
+}

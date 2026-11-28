@@ -1,0 +1,38 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:zombie_horse",
+    {
+      "id": "mca:female_zombie_villager",
+      "required": false
+    },
+    {
+      "id": "mca:male_zombie_villager",
+      "required": false
+    },
+    {
+      "id": "tfc_spirits:dullahan",
+      "required": false
+    },
+    {
+      "id": "valarian_conquest:draugr_archer",
+      "required": false
+    },
+    {
+      "id": "valarian_conquest:draugr_guard",
+      "required": false
+    },
+    {
+      "id": "valarian_conquest:draugr_knight",
+      "required": false
+    },
+    {
+      "id": "valarian_conquest:draugr_lord",
+      "required": false
+    },
+    {
+      "id": "valarian_conquest:draugr_spearman",
+      "required": false
+    }
+  ]
+}

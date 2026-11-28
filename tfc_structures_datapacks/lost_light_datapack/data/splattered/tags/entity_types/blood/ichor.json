@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "firmalife:bee",
+      "required": false
+    },
+    {
+      "id": "tfc:horseshoe_crab",
+      "required": false
+    },
+    {
+      "id": "tfc:crayfish",
+      "required": false
+    },
+    {
+      "id": "tfc:lobster",
+      "required": false
+    },
+    {
+      "id": "tfc:isopod",
+      "required": false
+    }
+  ]
+}

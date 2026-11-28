@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "tfc_spirits:dryad",
+      "required": false
+    },
+    {
+      "id": "tfc_spirits:fairy",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:foliaath",
+      "required": false
+    },
+    {
+      "id": "mowziesmobs:baby_foliaath",
+      "required": false
+    }
+  ]
+}

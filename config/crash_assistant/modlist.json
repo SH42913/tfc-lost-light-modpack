@@ -826,14 +826,6 @@
     "curseForgeHash": 2123199864,
     "modrinthHash": "72d8b68374f102859f3188cbebe7bb3d283cdccc"
   },
-  "extragore-1.20.1-5.2.3.1.jar": {
-    "jarName": "extragore-1.20.1-5.2.3.1.jar",
-    "modId": "extragore",
-    "name": "Extra Gore",
-    "version": "5.2.3.1",
-    "curseForgeHash": 3680345297,
-    "modrinthHash": "54efacc6db27a314284ba29bb176ca089e20a18b"
-  },
   "fabric-api-0.92.6+1.11.15+1.20.1.jar": {
     "jarName": "fabric-api-0.92.6+1.11.15+1.20.1.jar",
     "modId": "fabric_api",
@@ -2130,6 +2122,14 @@
     "version": "2.2.1+1.20.1+forge",
     "curseForgeHash": 4148956969,
     "modrinthHash": "e75686799054958804d711b1b6ceef4d132764b8"
+  },
+  "splattered-0.5.jar": {
+    "jarName": "splattered-0.5.jar",
+    "modId": "splattered",
+    "name": "Splattered",
+    "version": "0.5",
+    "curseForgeHash": 3073248532,
+    "modrinthHash": "a0d47a8397646d8b489d311064fac619f0144bf7"
   },
   "Stellar.View-1.20.1-0.5.3-Forge.jar": {
     "jarName": "Stellar.View-1.20.1-0.5.3-Forge.jar",
