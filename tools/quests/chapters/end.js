@@ -8,7 +8,8 @@ const { chapter, quest, item, kill, structure, dimension, link, lootCrate } = re
 
 const RARE = { rewards: [lootCrate('explore_rare')], budget: 4500 };
 const EPIC = { rewards: [lootCrate('explore_epic')], budget: 15000 };
-const TROPHY = { rewards: [lootCrate('boss_trophy')], budget: 40000 };
+// boss_trophy has black steel: the finales are reachable by deps early, but in practice need endgame gear
+const TROPHY = { rewards: [lootCrate('boss_trophy')], budget: 40000, tier: 'black_steel' };
 
 module.exports = chapter('end', {
   order: 14,

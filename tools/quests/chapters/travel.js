@@ -405,6 +405,7 @@ module.exports = chapter('travel', {
       tasks: [distance(2863, { title: { ru: 'Пройди 2863 км', en: 'Walk 2863 km' }, icon: 'sns:hiking_boots' })],
       rewards: [lootCrate('boss_trophy')],
       budget: 40000,
+      tier: 'black_steel', // 2863 km is an endgame walk
     }),
 
     quest('rider', {

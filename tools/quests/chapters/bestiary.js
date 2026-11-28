@@ -73,8 +73,8 @@ module.exports = chapter('bestiary', {
         item('#tfc:deals_slashing_damage', 1, { icon: 'tfc:metal/sword/bronze', title: { ru: 'Рубящее оружие', en: 'A slashing weapon' } }),
         item('#tfc:deals_crushing_damage', 1, { icon: 'tfc:metal/mace/bronze', title: { ru: 'Дробящее оружие', en: 'A crushing weapon' } }),
       ],
-      rewards: [reward('tfc:metal/ingot/bronze')],
-      budget: 6500,
+      rewards: [reward('tfc_arch:stone_arrow', 16)],
+      budget: 2000,
     }),
 
     // ---------------- predators ----------------

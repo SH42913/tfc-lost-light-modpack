@@ -55,6 +55,39 @@ for (const ch of chapters) {
   }
 }
 
+// ---------- progression tiers ----------
+// A quest's tier is the highest milestone among itself and all its ancestors (deps), or its own `tier` if higher:
+// `tier` is for quests whose tasks need more than their deps show. A reward must not be above the quest's tier,
+// otherwise it skips TFC progression (a bronze ingot before copper tools). Only tool-tier metals have a tier;
+// other metals (gold, brass, tin...) and ores are tier 0.
+const TIERS = [
+  ['copper', 'tfc/copper_pickaxe'], ['bronze', 'tfc/bronze'], ['iron', 'tfc/wrought_iron'],
+  ['steel', 'tfc/steel'], ['black_steel', 'metallurgy/black_steel'], ['red_blue_steel', 'tfc/blue_and_red_steel'],
+];
+const TIER_NAMES = ['stone', ...TIERS.map(([n]) => n)];
+const MILESTONE = new Map(TIERS.map(([, p], i) => [p, i + 1]));
+const METAL_TIER = {
+  copper: 1, bronze: 2, bismuth_bronze: 2, black_bronze: 2, wrought_iron: 3, pig_iron: 3, cast_iron: 3,
+  steel: 4, black_steel: 5, red_steel: 6, blue_steel: 6,
+};
+const itemTier = (id) => { const m = /^tfc:metal\/[a-z_]+\/([a-z_]+)$/.exec(id); return (m && METAL_TIER[m[1]]) || 0; };
+for (const p of MILESTONE.keys()) if (!byPath.has(p)) err(`tier milestone ${p}: unknown quest`);
+const tierMemo = new Map();
+function questTier(p) {
+  if (tierMemo.has(p)) return tierMemo.get(p);
+  tierMemo.set(p, 0); // cycles are reported below
+  const { ch, q } = byPath.get(p);
+  let t = MILESTONE.get(p) || 0;
+  if (q.tier != null) {
+    const own = TIER_NAMES.indexOf(q.tier);
+    if (own < 0) err(`${p}: unknown tier ${q.tier} (${TIER_NAMES.join(', ')})`);
+    t = Math.max(t, own);
+  }
+  for (const d of q.deps || []) { const dp = d.includes('/') ? d : `${ch.key}/${d}`; if (byPath.has(dp)) t = Math.max(t, questTier(dp)); }
+  tierMemo.set(p, t);
+  return t;
+}
+
 // ---------- --pull: positions from the game into layout.json ----------
 if (PULL) {
   const idToPath = new Map([...byPath.keys()].map((p) => [stableId(p), p]));
@@ -293,6 +326,7 @@ function buildReward(r, i, qp, lk, budgeted = true) {
   const o = { id: stableId(`${qp}/reward#${i}`), type: r.type };
   if (r.title) o.title = addText(`${lk}.reward${i}`, r.title, where);
   let worth = 0;
+  let tierItem;
   switch (r.type) {
     case 'item':
       checkSpec(r.spec, where);
@@ -300,6 +334,7 @@ function buildReward(r, i, qp, lk, budgeted = true) {
       o.item = r.nbt ? { id: r.spec, Count: B(1), tag: r.nbt } : r.spec;
       if (r.count > 1) o.count = r.count;
       worth = (eco.value(r.spec) || 0) * r.count;
+      tierItem = r.spec;
       if (!eco.value(r.spec) && budgeted) warn(`${where}: ${r.spec} has no economy value`);
       break;
     case 'xp': o.xp = r.amount; break;
@@ -316,13 +351,14 @@ function buildReward(r, i, qp, lk, budgeted = true) {
       if (r.type === 'loot' && !t.crate) err(`${where}: table ${r.table} has no crate`);
       o.table_id = L(idLong(stableId('table/' + r.table)));
       worth = r.type === 'all_table' ? t.worthAll : r.type === 'choice' ? t.worthMax : t.worthAvg * (r.type === 'loot' ? t.lootSize : 1);
+      tierItem = t.tierItem;
       break;
     }
     default: err(`${where}: unknown reward type ${r.type}`);
   }
   if (r.auto) o.auto = r.auto;
   if (r.team) o.team_reward = true;
-  return { o, worth };
+  return { o, worth, tier: tierItem ? itemTier(tierItem) : 0, tierItem };
 }
 
 // Auto layout for quests without a position: column = dependency depth inside the chapter,
@@ -389,6 +425,8 @@ tables.forEach((t, ti) => {
     worthAvg: Math.round(entries.reduce((s2, e, i) => s2 + vals[i] * e.weight, 0) / wsum),
     worthMax: Math.max(0, ...vals),
     worthAll: vals.reduce((a, b) => a + b, 0),
+    // highest tool-tier metal of the table; anyTier tables allow them as a random chance at any tier
+    tierItem: t.anyTier ? undefined : entries.map((e) => e.spec).reduce((a, b) => (itemTier(b) > itemTier(a || '') ? b : a), undefined),
   };
   tableByKey.set(t.key, info);
   if (!entries.length) err(`${where}: no entries`);
@@ -438,8 +476,12 @@ chapters.forEach((ch, ci) => {
     if (q.icon && !items.has(q.icon)) err(`${qp}: unknown icon ${q.icon}`);
     const rewards = (q.rewards || []).map((r, i) => buildReward(r, i, qp, lk, q.budget != null));
     const worth = rewards.reduce((s, r) => s + r.worth, 0);
+    const tier = questTier(qp);
+    for (const [i, r] of rewards.entries()) {
+      if (r.tier > tier) warn(`${qp} reward#${i}: ${r.tierItem} is ${TIER_NAMES[r.tier]} tier, quest is reachable at ${TIER_NAMES[tier]}`);
+    }
     if (q.budget != null) {
-      budgetRows.push([qp, q.budget, worth]);
+      budgetRows.push([qp, q.budget, worth, TIER_NAMES[tier]]);
       if (worth > q.budget * 1.5 || worth < q.budget / 1.5) warn(`${qp}: rewards worth ${worth}, budget ${q.budget}`);
     }
     quests.push({
@@ -552,7 +594,7 @@ files['chapter_groups.snbt'] = {
 
 // ---------- report & write ----------
 for (const w of warns) console.log('WARN ' + w);
-if (process.env.SHOW_BUDGET) for (const [p, b, w] of budgetRows) console.log(`${p.padEnd(40)} budget ${String(b).padStart(6)}  rewards ${String(w).padStart(6)}`);
+if (process.env.SHOW_BUDGET) for (const [p, b, w, t] of budgetRows) console.log(`${p.padEnd(40)} budget ${String(b).padStart(6)}  rewards ${String(w).padStart(6)}  tier ${t}`);
 if (errors.length) {
   for (const e of errors) console.log('ERROR ' + e);
   console.log(`${errors.length} error(s), nothing written`);
@@ -577,7 +619,8 @@ for (const kind of ['structure', 'biome', 'entity_types', 'blocks']) {
 
 fs.mkdirSync(LANG_DIR, { recursive: true });
 for (const [l, obj] of Object.entries(lang)) {
-  const sorted = Object.fromEntries(Object.keys(obj).sort().map((k) => [k, obj[k]]));
+  // lang values are format strings: a bare '%' (e.g. "30%") makes Minecraft show "Format error: ..."
+  const sorted = Object.fromEntries(Object.keys(obj).sort().map((k) => [k, obj[k].replace(/%/g, '%%')]));
   fs.writeFileSync(path.join(LANG_DIR, l + '.json'), JSON.stringify(sorted, null, 2) + '\n');
 }
 

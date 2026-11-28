@@ -180,8 +180,8 @@ module.exports = chapter('metallurgy', {
       deps: ['tfc/vessel'],
       optional: true,
       tasks: [item('tfc:ceramic/vessel', 2)],
-      rewards: [reward('tfc:metal/ingot/copper')],
-      budget: 3000,
+      rewards: [reward('tfc:ore/normal_native_copper', 4)],
+      budget: 2000,
     }),
 
     quest('insulation', {
@@ -290,7 +290,7 @@ module.exports = chapter('metallurgy', {
         item('tfc_dynamite:stable_dynamite_stick', 4),
         item('tfc_dynamite:fuse_cord', 8),
       ],
-      rewards: [reward('tfc:metal/ingot/bronze')],
+      rewards: [reward('tfc:metal/ingot/copper', 2)],
       budget: 6500,
     }),
 
@@ -313,8 +313,9 @@ module.exports = chapter('metallurgy', {
         item(anyOf('tfc_dynamite:stable_quarry_dynamite_stick', 'tfc_dynamite:reinforced_quarry_dynamite_stick'), 4, { icon: 'tfc_dynamite:stable_quarry_dynamite_stick', title: { ru: 'Карьерный динамит', en: 'Quarry dynamite' } }),
         item('tfc_dynamite:blasting_cap', 2),
       ],
-      rewards: [reward('tfc:metal/ingot/wrought_iron')],
+      rewards: [reward('tfc:metal/ingot/bronze'), reward('tfc:metal/ingot/brass')],
       budget: 10000,
+      tier: 'bronze', // the plunger needs brass mechanisms
     }),
 
     quest('channel_casting', {

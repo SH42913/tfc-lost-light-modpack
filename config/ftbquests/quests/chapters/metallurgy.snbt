@@ -395,8 +395,9 @@
 			id: "79960451FF78B9FB"
 			optional: true
 			rewards: [{
+				count: 4
 				id: "1AEFEBE2DAE18696"
-				item: "tfc:metal/ingot/copper"
+				item: "tfc:ore/normal_native_copper"
 				type: "item"
 			}]
 			subtitle: "{quests.lost_light.metallurgy.crude_crucible.subtitle}"
@@ -537,8 +538,9 @@
 			icon: "tfc_dynamite:stable_dynamite_stick"
 			id: "5F9CA70358C40074"
 			rewards: [{
+				count: 2
 				id: "097C34449EAC0A2F"
-				item: "tfc:metal/ingot/bronze"
+				item: "tfc:metal/ingot/copper"
 				type: "item"
 			}]
 			subtitle: "{quests.lost_light.metallurgy.dynamite.subtitle}"
@@ -566,11 +568,18 @@
 			icon: "tfc_dynamite:plunger"
 			id: "19FA51788E48B4EC"
 			optional: true
-			rewards: [{
-				id: "27CE3F15ACD50F54"
-				item: "tfc:metal/ingot/wrought_iron"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "27CE3F15ACD50F54"
+					item: "tfc:metal/ingot/bronze"
+					type: "item"
+				}
+				{
+					id: "5AEA6B2381F34663"
+					item: "tfc:metal/ingot/brass"
+					type: "item"
+				}
+			]
 			subtitle: "{quests.lost_light.metallurgy.blasting.subtitle}"
 			tasks: [
 				{

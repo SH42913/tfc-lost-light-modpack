@@ -59,8 +59,9 @@
 			}
 			id: "1D6B426E123A36D1"
 			rewards: [{
+				count: 16
 				id: "2EAB156D7EF0CA00"
-				item: "tfc:metal/ingot/bronze"
+				item: "tfc_arch:stone_arrow"
 				type: "item"
 			}]
 			subtitle: "{quests.lost_light.bestiary.damage_types.subtitle}"

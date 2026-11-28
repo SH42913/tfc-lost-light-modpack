@@ -1,5 +1,7 @@
 // Reward tables (FTB Quests reward_tables/*.snbt). Quests use them with random(), choice(), allTable(), lootCrate().
 // entry(item, count, weight): worth of a table = weighted mean of economy.value (tools/economy) * count.
+// Tool-tier metals in a table must not outrun the progression tier of the quests using it (gen_quests.js checks);
+// anyTier: true allows them as a random chance at any tier.
 const { table, entry } = require('./lib');
 
 module.exports = [
@@ -7,6 +9,7 @@ module.exports = [
   table('explore_common', {
     title: { ru: 'Находки путника', en: 'Traveller\'s Finds' },
     icon: 'tfc:wood/chest/oak',
+    anyTier: true, // 2 native copper is ore: it still has to be smelted
     crate: { name: { ru: 'Потёртый мешок путника', en: 'Worn Traveller\'s Bag' }, color: 0x9C7A4B },
     entries: [
       entry('tfc:gem/pyrite', 2, 3),
@@ -24,6 +27,7 @@ module.exports = [
   table('explore_rare', {
     title: { ru: 'Ценная добыча', en: 'Valuable Loot' },
     icon: 'tfc:wood/chest/blackwood',
+    anyTier: true, // a bronze ingot by chance is fine even before copper tools
     crate: { name: { ru: 'Окованный сундучок', en: 'Iron-bound Chest' }, color: 0x4B7FBF },
     entries: [
       entry('tfc:metal/ingot/bronze', 1, 2),
@@ -44,14 +48,15 @@ module.exports = [
     title: { ru: 'Сокровища древних', en: 'Treasures of the Ancients' },
     icon: 'minecraft:ender_chest',
     crate: { name: { ru: 'Сундук древних', en: 'Ancient Chest' }, color: 0xD4AF37, glow: true },
+    // most of its quests can be done with stone tools: no tool-tier metals here
     entries: [
-      entry('tfc:metal/ingot/black_bronze', 2, 2),
-      entry('tfc:metal/ingot/wrought_iron', 2, 2),
-      entry('tfc:metal/ingot/steel', 1, 2),
-      entry('tfc:metal/ingot/black_steel', 1, 1),
+      entry('tfc:metal/ingot/gold', 4, 2),
+      entry('tfc:gem/emerald', 15, 2),
+      entry('waystones:warp_scroll', 5, 2),
       entry('tfc:gem/diamond', 10, 2),
       entry('minecraft:golden_apple', 2, 1),
       entry('minecraft:ender_pearl', 8, 1),
+      entry('minecraft:experience_bottle', 24, 1),
     ],
   }),
 

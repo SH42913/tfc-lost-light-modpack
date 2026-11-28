@@ -15,13 +15,13 @@
 	loot_size: 1
 	order_index: 2
 	rewards: [
-		{ count: 2, item: "tfc:metal/ingot/black_bronze", weight: 2.0f }
-		{ count: 2, item: "tfc:metal/ingot/wrought_iron", weight: 2.0f }
-		{ item: "tfc:metal/ingot/steel", weight: 2.0f }
-		{ item: "tfc:metal/ingot/black_steel" }
+		{ count: 4, item: "tfc:metal/ingot/gold", weight: 2.0f }
+		{ count: 15, item: "tfc:gem/emerald", weight: 2.0f }
+		{ count: 5, item: "waystones:warp_scroll", weight: 2.0f }
 		{ count: 10, item: "tfc:gem/diamond", weight: 2.0f }
 		{ count: 2, item: "minecraft:golden_apple" }
 		{ count: 8, item: "minecraft:ender_pearl" }
+		{ count: 24, item: "minecraft:experience_bottle" }
 	]
 	title: "{quests.lost_light.table.explore_epic}"
 	use_title: true
