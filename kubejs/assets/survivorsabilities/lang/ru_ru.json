@@ -1,0 +1,17 @@
+{
+  "attribute.name.survivorsabilities.hunger_tolerance": "Устойчивость к голоду",
+  "attribute.name.survivorsabilities.max_load": "Максимальная грузоподъёмность",
+  "attribute.name.survivorsabilities.resilience": "Самоисцеление",
+  "attribute.name.survivorsabilities.blood_scent": "Запах крови",
+  "attribute.name.survivorsabilities.animal_trust": "Доверие животных",
+  "attribute.name.survivorsabilities.tfc_fortune": "Удача шахтёра",
+  "attribute.name.survivorsabilities.appetite": "Аппетит",
+  "effect.survivorsabilities.workhorse": "Рабочая лошадка",
+  "effect.survivorsabilities.neptune_vision": "Зрение Нептуна",
+  "effect.survivorsabilities.pluto_vision": "Зрение Плутона",
+  "effect.survivorsabilities.artemis_vision": "Зрение Артемиды",
+  "effect.survivorsabilities.appetite": "Аппетит",
+  "effect.survivorsabilities.overeaten": "Переедание",
+  "effect.survivorsabilities.agitation": "Беспокойство",
+  "message.survivorsabilities.blood_scent_alert": "Запах крови привлёк хищника."
+}
