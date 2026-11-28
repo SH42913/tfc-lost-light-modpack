@@ -2532,6 +2532,12 @@
       "whitelisted_biomes": [
         "#tfc_structures:visgothians"
       ]
+    },
+    {
+      "name": "fields:field",
+      "whitelisted_biomes": [
+        "#tfc_structures:is_plains"
+      ]
     }
   ],
   "structure_sets": [
@@ -2637,6 +2643,10 @@
     },
     {
       "name": "dungeons_arise:minor_structures",
+      "is_disabled": true
+    },
+    {
+      "name": "fields:fields",
       "is_disabled": true
     },
     {

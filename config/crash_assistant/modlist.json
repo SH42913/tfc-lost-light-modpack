@@ -922,6 +922,14 @@
     "curseForgeHash": 2683111440,
     "modrinthHash": "417fb6ce8f52abf40bd9d0390371790f9576f8ba"
   },
+  "fields-1.20.1-1.2.0.jar": {
+    "jarName": "fields-1.20.1-1.2.0.jar",
+    "modId": "fields",
+    "name": "Fields",
+    "version": "1.2.0",
+    "curseForgeHash": 3564875466,
+    "modrinthHash": "5893072956a62b8a20c137334070e7c52e2727ad"
+  },
   "FirmaCivilization-1.20.1-1.0.9.jar": {
     "jarName": "FirmaCivilization-1.20.1-1.0.9.jar",
     "modId": "firmaciv",

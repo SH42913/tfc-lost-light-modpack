@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "fields:field",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 1258299259,
+    "spacing": 32,
+    "separation": 8,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 10
+    }
+  }
+}

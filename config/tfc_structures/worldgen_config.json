@@ -262,7 +262,9 @@
         "tfc:plains",
         "tfc:plateau"
       ],
-      "structures": []
+      "structures": [
+        "fields:field"
+      ]
     },
     {
       "id": "tfc_structures:buried_treasure",
