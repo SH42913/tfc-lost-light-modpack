@@ -789,6 +789,33 @@
 			x: 0.0d
 			y: 3.0d
 		}
+		{
+			description: [
+				"{quests.lost_light.bestiary.sunrise.desc.0}"
+				""
+				"{quests.lost_light.bestiary.sunrise.desc.2}"
+			]
+			icon: "tfc:rock/cobble/gabbro"
+			id: "34E1442BE5FEE18C"
+			invisible: true
+			optional: true
+			rewards: [{
+				id: "1CC55C0AAF9C3E99"
+				item: "tfc:rock/cobble/gabbro"
+				title: "{quests.lost_light.bestiary.sunrise.reward0}"
+				type: "item"
+			}]
+			subtitle: "{quests.lost_light.bestiary.sunrise.subtitle}"
+			tasks: [{
+				icon: "tfc:rock/cobble/gabbro"
+				id: "7E607D1090506A53"
+				title: "{quests.lost_light.bestiary.sunrise.task0}"
+				type: "custom"
+			}]
+			title: "{quests.lost_light.bestiary.sunrise.title}"
+			x: 0.0d
+			y: 7.5d
+		}
 	]
 	subtitle: ["{quests.lost_light.bestiary.subtitle.0}"]
 	title: "{quests.lost_light.bestiary.title}"

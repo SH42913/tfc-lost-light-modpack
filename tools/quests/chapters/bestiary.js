@@ -4,7 +4,7 @@
 // Fey creatures (fairies, dryads) are left out on purpose: killing them angers the fey.
 // Text formatting: &6 - names, &e - where to look, &r - reset.
 const { chapter, quest, item, kill, observe, stat, reward, lootCrate } = require('../lib');
-const { killAny, killWithProjectile, diedTo, diedToOwnProjectile } = require('../custom');
+const { killAny, killWithProjectile, diedTo, diedToOwnProjectile, sunDeath } = require('../custom');
 
 const COMMON = { rewards: [lootCrate('explore_common')], budget: 1500 };
 const RARE = { rewards: [lootCrate('explore_rare')], budget: 4500 };
@@ -513,6 +513,29 @@ module.exports = chapter('bestiary', {
       hidden: 'invisible',
       tasks: [diedTo(['tfc_spirits:hunchback_troll', 'tfc_spirits:mage_troll'], { title: { ru: 'Погибни от тролля', en: 'Get killed by a troll' }, icon: 'minecraft:bone' })],
       rewards: [reward('minecraft:bone', 1, { title: { ru: 'Всё, что осталось', en: 'All that was left' } })],
+    }),
+
+    // A troll in the sun dies by LivingEntity.kill() (generic_kill, no attacker) and turns to stone: custom.js sunDeath.
+    quest('sunrise', {
+      title: { ru: 'Заря вас застань!', en: 'Dawn Take You!' },
+      subtitle: { ru: 'И станьте камнем', en: 'And be stone to you' },
+      desc: {
+        ru: [
+          'Тролль так увлёкся погоней, что не заметил, как посветлело небо. Первый же луч солнца застал его врасплох — и на тропе осталась груда камня.',
+          '',
+          'Старая уловка: заговори тролля до рассвета, и он сам станет скалой.',
+        ],
+        en: [
+          'The troll was so caught up in the chase that it never noticed the sky growing pale. The first ray of sun caught it unawares, and only a heap of stone was left on the path.',
+          '',
+          'An old trick: keep a troll busy until dawn, and it turns to rock all by itself.',
+        ],
+      },
+      icon: 'tfc:rock/cobble/gabbro',
+      optional: true,
+      hidden: 'invisible',
+      tasks: [sunDeath(['tfc_spirits:hunchback_troll', 'tfc_spirits:mage_troll'], { title: { ru: 'Пусть солнце застанет тролля рядом с тобой', en: 'Let the sun catch a troll near you' }, icon: 'tfc:rock/cobble/gabbro' })],
+      rewards: [reward('tfc:rock/cobble/gabbro', 1, { title: { ru: 'Кусочек тролля', en: 'A piece of troll' } })],
     }),
   ],
 });

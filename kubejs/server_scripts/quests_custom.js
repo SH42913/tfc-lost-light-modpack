@@ -1106,6 +1106,11 @@ FTBQuestsEvents.customTask('0A40668F8F02567A', event => {
   event.maxProgress = 1
 })
 
+// bestiary/sunrise task#0
+FTBQuestsEvents.customTask('7E607D1090506A53', event => {
+  event.maxProgress = 1
+})
+
 // bosses/regicide task#0
 FTBQuestsEvents.customTask('29A3A74181B032D3', event => {
   event.maxProgress = 1
@@ -1634,7 +1639,8 @@ FTBQuestsEvents.customTask('39BA4A1B21B57A2F', event => {
 // - QUEST_KILL_TASKS: a player kills an entity of the type;
 // - QUEST_KILL_WITH_TASKS: a player kills any entity with a projectile of the type (the damage source's direct entity);
 // - QUEST_DIED_TO_TASKS: a player is killed by an entity of the type (an explosion counts as its source, e.g. a creeper);
-// - QUEST_SELF_KILL_WITH_TASKS: a player is killed by their own projectile of the type (e.g. a brick thrown straight up).
+// - QUEST_SELF_KILL_WITH_TASKS: a player is killed by their own projectile of the type (e.g. a brick thrown straight up);
+// - QUEST_SUN_DEATH_TASKS: an entity of the type is killed by sunlight (TFC Spirits trolls) within 24 blocks of a player.
 // addProgress ignores tasks of quests the team can't start yet.
 const QUEST_KILL_TASKS = {
   'minecraft:cave_spider': ['6D8DB3C9C1078118'],
@@ -1708,6 +1714,11 @@ const QUEST_DIED_TO_TASKS = {
 const QUEST_SELF_KILL_WITH_TASKS = {
   'supplementaries:brick_projectile': ['62EE68668C4BAC67'],
 }
+const QUEST_SUN_DEATH_TASKS = {
+  'tfc_spirits:hunchback_troll': ['7E607D1090506A53'],
+  'tfc_spirits:mage_troll': ['7E607D1090506A53'],
+}
+const Sunlight = Java.loadClass('net.shret.tfc_spirits.entity.Sunlight')
 const questAddProgress = (player, tasks) => {
   let data = FTBQuests.getServerDataFromPlayer(player)
   for (let i = 0; i < tasks.length; i++) data.addProgress(tasks[i], 1)
@@ -1724,6 +1735,23 @@ EntityEvents.death(event => {
     let selfTasks = ownProjectile && attacker && String(attacker.uuid) == String(event.entity.uuid)
       ? QUEST_SELF_KILL_WITH_TASKS[String(ownProjectile.type)] : null
     if (selfTasks) questAddProgress(event.entity, selfTasks)
+    return
+  }
+  let sunTasks = QUEST_SUN_DEATH_TASKS[String(event.entity.type)]
+  if (sunTasks && !source.player && String(source.getType()) == 'genericKill') {
+    try {
+      let entity = event.entity
+      if (Sunlight.burns(entity)) {
+        // KubeJS getPlayers(), not vanilla players(): Rhino resolves level.players to the getter's value, not the method
+        let players = entity.level.getPlayers()
+        for (let i = 0; i < players.size(); i++) {
+          let p = players.get(i)
+          if (!p.isSpectator() && p.distanceToSqr(entity) <= 24 * 24) questAddProgress(p, sunTasks)
+        }
+      }
+    } catch (e) {
+      console.error('quest sun death: ' + e)
+    }
     return
   }
   let player = source.player

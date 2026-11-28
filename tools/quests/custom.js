@@ -194,6 +194,17 @@ function diedTo(entities, opts = {}) {
 }
 
 /**
+ * A mob of one of the entity types is killed by sunlight (TFC Spirits trolls) near a player; every player within
+ * 24 blocks gets the progress. A troll in the sun calls LivingEntity.kill() - damage type generic_kill with no attacker,
+ * an ordinary death - so it comes through the generated EntityEvents.death handler, which checks
+ * TFC Spirits' own Sunlight.burns(entity) (day + open sky or only light-transparent blocks above).
+ * Petrification alone proves nothing: a troll turns to stone on any death, also when a player kills it. opts: title, icon.
+ */
+function sunDeath(entities, opts = {}) {
+  return custom(null, { kind: 'sunDeath', onSunDeath: [].concat(entities), max: 1, ...opts });
+}
+
+/**
  * An enchanted item (not an enchanted book) in the inventory with at least `min` enchantments. opts: title, icon.
  */
 function hasEnchanted(min = 1, opts = {}) {
@@ -319,6 +330,6 @@ function nearRedeemedOutlaw(opts = {}) {
 }
 
 module.exports = {
-  hasFluid, hasFoodTrait, hasRottenFood, climate, altitude, distance, season, fullMoon, nearFamiliar, killAny, killWithProjectile, diedTo, diedToOwnProjectile, hasEnchanted,
+  hasFluid, hasFoodTrait, hasRottenFood, climate, altitude, distance, season, fullMoon, nearFamiliar, killAny, killWithProjectile, diedTo, diedToOwnProjectile, sunDeath, hasEnchanted,
   inMcaVillage, reputationTier, reputationTierAtMost, reputationIncident, nearSurrenderedOutlaw, nearRedeemedOutlaw, FOOD_TRAITS,
 };

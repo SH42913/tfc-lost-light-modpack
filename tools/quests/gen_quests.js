@@ -311,8 +311,8 @@ function buildTask(t, i, qp, lk) {
       if (t.value > 2147483647) err(`${where}: stat value over int range`);
       break;
     case 'custom':
-      for (const e of [...(t.onKill || []), ...(t.onKillWith || []), ...(t.onDeathBy || []), ...(t.onSelfKillWith || [])]) if (!entities.has(e)) err(`${where}: unknown entity ${e}`);
-      if (!t.check && !t.onKill && !t.onKillWith && !t.onDeathBy && !t.onSelfKillWith) err(`${where}: custom task without check, onKill, onKillWith, onDeathBy or onSelfKillWith`);
+      for (const e of [...(t.onKill || []), ...(t.onKillWith || []), ...(t.onDeathBy || []), ...(t.onSelfKillWith || []), ...(t.onSunDeath || [])]) if (!entities.has(e)) err(`${where}: unknown entity ${e}`);
+      if (!t.check && !t.onKill && !t.onKillWith && !t.onDeathBy && !t.onSelfKillWith && !t.onSunDeath) err(`${where}: custom task without check, onKill, onKillWith, onDeathBy, onSelfKillWith or onSunDeath`);
       customTasks.push({ id: o.id, where, ...t });
       break;
     default: err(`${where}: unknown task type ${t.type}`);
@@ -625,7 +625,7 @@ for (const [l, obj] of Object.entries(lang)) {
 }
 
 if (customTasks.length) {
-  // a task either has a periodic check, or gets progress from a game event (onKill: the death handler below)
+  // a task either has a periodic check, or gets progress from a game event (onKill, onSunDeath...: the death handler below)
   const body = customTasks.map((t) => [
     `// ${t.where}`,
     `FTBQuestsEvents.customTask('${t.id}', event => {`,
@@ -653,19 +653,44 @@ if (customTasks.length) {
     for (const t of customTasks.filter((x) => x[field])) for (const e of t[field]) (m[e] ||= []).push(t.id);
     return `{\n${Object.keys(m).sort().map((k) => `  '${k}': [${m[k].map((id) => `'${id}'`).join(', ')}],`).join('\n')}\n}`;
   };
-  const anyDeathTasks = customTasks.some((x) => x.onKill || x.onKillWith || x.onDeathBy || x.onSelfKillWith);
+  const anyDeathTasks = customTasks.some((x) => x.onKill || x.onKillWith || x.onDeathBy || x.onSelfKillWith || x.onSunDeath);
+  const anySunDeath = customTasks.some((x) => x.onSunDeath);
+  // A TFC Spirits troll in the sun calls LivingEntity.kill(): damage type generic_kill (msgId genericKill), no attacker.
+  // /kill gives the same source, so the mod's own Sunlight.burns(entity) (day + exposed to the sky) tells the sun apart.
+  // Every player within 24 blocks gets the progress. Guarded: an exception here must not break the other death tasks.
+  const sunJs = anySunDeath ? `
+  let sunTasks = QUEST_SUN_DEATH_TASKS[String(event.entity.type)]
+  if (sunTasks && !source.player && String(source.getType()) == 'genericKill') {
+    try {
+      let entity = event.entity
+      if (Sunlight.burns(entity)) {
+        // KubeJS getPlayers(), not vanilla players(): Rhino resolves level.players to the getter's value, not the method
+        let players = entity.level.getPlayers()
+        for (let i = 0; i < players.size(); i++) {
+          let p = players.get(i)
+          if (!p.isSpectator() && p.distanceToSqr(entity) <= 24 * 24) questAddProgress(p, sunTasks)
+        }
+      }
+    } catch (e) {
+      console.error('quest sun death: ' + e)
+    }
+    return
+  }` : '';
   const killJs = anyDeathTasks ? `
 
 // Tasks driven by deaths, keyed by entity type:
 // - QUEST_KILL_TASKS: a player kills an entity of the type;
 // - QUEST_KILL_WITH_TASKS: a player kills any entity with a projectile of the type (the damage source's direct entity);
 // - QUEST_DIED_TO_TASKS: a player is killed by an entity of the type (an explosion counts as its source, e.g. a creeper);
-// - QUEST_SELF_KILL_WITH_TASKS: a player is killed by their own projectile of the type (e.g. a brick thrown straight up).
+// - QUEST_SELF_KILL_WITH_TASKS: a player is killed by their own projectile of the type (e.g. a brick thrown straight up)${anySunDeath ? `;
+// - QUEST_SUN_DEATH_TASKS: an entity of the type is killed by sunlight (TFC Spirits trolls) within 24 blocks of a player` : ''}.
 // addProgress ignores tasks of quests the team can't start yet.
 const QUEST_KILL_TASKS = ${taskMap('onKill')}
 const QUEST_KILL_WITH_TASKS = ${taskMap('onKillWith')}
 const QUEST_DIED_TO_TASKS = ${taskMap('onDeathBy')}
-const QUEST_SELF_KILL_WITH_TASKS = ${taskMap('onSelfKillWith')}
+const QUEST_SELF_KILL_WITH_TASKS = ${taskMap('onSelfKillWith')}${anySunDeath ? `
+const QUEST_SUN_DEATH_TASKS = ${taskMap('onSunDeath')}
+const Sunlight = Java.loadClass('net.shret.tfc_spirits.entity.Sunlight')` : ''}
 const questAddProgress = (player, tasks) => {
   let data = FTBQuests.getServerDataFromPlayer(player)
   for (let i = 0; i < tasks.length; i++) data.addProgress(tasks[i], 1)
@@ -683,7 +708,7 @@ EntityEvents.death(event => {
       ? QUEST_SELF_KILL_WITH_TASKS[String(ownProjectile.type)] : null
     if (selfTasks) questAddProgress(event.entity, selfTasks)
     return
-  }
+  }${sunJs}
   let player = source.player
   if (!player) return
   let tasks = QUEST_KILL_TASKS[String(event.entity.type)]

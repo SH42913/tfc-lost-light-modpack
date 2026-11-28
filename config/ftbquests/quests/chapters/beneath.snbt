@@ -71,7 +71,7 @@
 						Count: 1
 						ForgeCaps: {
 							"tfc:food": {
-								creationDate: 6000L
+								creationDate: 30000L
 								traits: [ ]
 							}
 						}
@@ -261,7 +261,7 @@
 				Count: 1
 				ForgeCaps: {
 					"tfc:food": {
-						creationDate: 6000L
+						creationDate: 30000L
 						traits: [ ]
 					}
 				}
