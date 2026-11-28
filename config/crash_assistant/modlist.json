@@ -1282,6 +1282,14 @@
     "curseForgeHash": 1204092001,
     "modrinthHash": "c4339eb3ef0c4728cb511efe60726653a35c7a0d"
   },
+  "jdamageindicators-forge-1.20.1-2.3.1.jar": {
+    "jarName": "jdamageindicators-forge-1.20.1-2.3.1.jar",
+    "modId": "jeremyseqsdamageindicators",
+    "name": "JeremySeq\u0027s Damage Indicator",
+    "version": "2.3.1",
+    "curseForgeHash": 2302457612,
+    "modrinthHash": "77b3abea43210ff6a3937d1e8d289fbbd1a17948"
+  },
   "jearchaeology-1.20.1-1.0.4.jar": {
     "jarName": "jearchaeology-1.20.1-1.0.4.jar",
     "modId": "jearchaeology",
@@ -2698,6 +2706,14 @@
     "version": "1.1.0",
     "curseForgeHash": 3465485700,
     "modrinthHash": "208520472dc438db3de2dacd1aa4a969943e45b1"
+  },
+  "weatherglass-0.6.2-1.20.1-forge.jar": {
+    "jarName": "weatherglass-0.6.2-1.20.1-forge.jar",
+    "modId": "weatherglass",
+    "name": "Weather Glass",
+    "version": "0.6.2+1.20.1-forge",
+    "curseForgeHash": 1078065311,
+    "modrinthHash": "c0190b0fc144b53caedbad185caa5be43aacbc70"
   },
   "woodencog-1.2.17-1.20.1.jar": {
     "jarName": "woodencog-1.2.17-1.20.1.jar",
