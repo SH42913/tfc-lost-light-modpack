@@ -1,10 +1,10 @@
 {
- "title": {
-    "text": "You know what that means: FISH!",
+  "title": {
+    "translate": "tfc_tips.tip.fish_hook.title",
     "bold": true,
     "color": "yellow"
   },
   "tip": {
-    "text": "Fishing rods need to be crafted with fishing hooks, and also need bait. Seeds or Shellfish make good bait or small fish!"
+    "translate": "tfc_tips.tip.fish_hook"
   }
 }

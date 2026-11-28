@@ -1,10 +1,10 @@
 {
- "title": {
-    "text": "Sedimentary, dear Watson!",
+  "title": {
+    "translate": "tfc_tips.tip.sedimentary_rocks.title",
     "bold": true,
     "color": "yellow"
   },
   "tip": {
-    "text": "Shale, Claystone, Limestone, Conglomerate, Dolomite, Chert, and Chalk are all sedimentary rocks. These are usually found near the top layers of rock, and can contain ores of Iron and Bismuth!"
+    "translate": "tfc_tips.tip.sedimentary_rocks"
   }
 }

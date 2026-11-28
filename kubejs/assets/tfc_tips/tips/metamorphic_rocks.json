@@ -1,10 +1,10 @@
 {
- "title": {
-    "text": "Metamorphic",
+  "title": {
+    "translate": "tfc_tips.tip.metamorphic_rocks.title",
     "bold": true,
     "color": "yellow"
   },
   "tip": {
-    "text": "Quartzite, Slate, Phyllite, Schist, Gneiss, and Marbleare all Metamorphic rocks! These are found below sedimentary, and can contain Copper ores!"
+    "translate": "tfc_tips.tip.metamorphic_rocks"
   }
 }

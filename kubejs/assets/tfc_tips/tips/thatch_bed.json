@@ -1,10 +1,10 @@
 {
- "title": {
-    "text": "Nap Time!",
+  "title": {
+    "translate": "tfc_tips.tip.thatch_bed.title",
     "bold": true,
     "color": "yellow"
   },
   "tip": {
-    "text": "Place 2 thatch blocks and a large hide to make a bed! You can't sleep, but you can set your spawnpoint"
+    "translate": "tfc_tips.tip.thatch_bed"
   }
 }

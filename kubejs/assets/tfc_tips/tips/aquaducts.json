@@ -1,10 +1,10 @@
 {
- "title": {
-    "text": "Pesky Plumbers",
+  "title": {
+    "translate": "tfc_tips.tip.aquaducts.title",
     "bold": true,
     "color": "yellow"
   },
   "tip": {
-    "text": "Need to move water around? Use bricks and mortar to create aquaducts!"
+    "translate": "tfc_tips.tip.aquaducts"
   }
 }

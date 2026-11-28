@@ -1,10 +1,10 @@
 {
- "title": {
-    "text": "Spooky Scary Skeletons!",
+  "title": {
+    "translate": "tfc_tips.tip.skeletons.title",
     "bold": true,
     "color": "yellow"
   },
   "tip": {
-    "text": "Skeletons are immune to all peircing damage. Beat them with hammers or other blunt damage instead! What, you thought you could just stab them in the ribs?"
+    "translate": "tfc_tips.tip.skeletons"
   }
 }

@@ -1,10 +1,10 @@
 {
- "title": {
-    "text": "Upgrades, people!",
+  "title": {
+    "translate": "tfc_tips.tip.bronze.title",
     "bold": true,
     "color": "yellow"
   },
   "tip": {
-    "text": "Copper not cutting it? Bronze can be made by mixing ~9 parts copper to ~1 part tin in a vessle and melting it!"
+    "translate": "tfc_tips.tip.bronze"
   }
 }

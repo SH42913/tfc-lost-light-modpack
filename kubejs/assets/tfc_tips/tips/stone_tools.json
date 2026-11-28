@@ -1,10 +1,10 @@
 {
- "title": {
-    "text": "Sticks and Stones",
+  "title": {
+    "translate": "tfc_tips.tip.stone_tools.title",
     "bold": true,
     "color": "yellow"
   },
   "tip": {
-    "text": "Need some tools? Grab 2 rocks and right click to start knapping!"
+    "translate": "tfc_tips.tip.stone_tools"
   }
 }

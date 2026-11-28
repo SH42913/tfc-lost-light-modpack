@@ -1,10 +1,10 @@
 {
- "title": {
-    "text": "Goldrush",
+  "title": {
+    "translate": "tfc_tips.tip.panning.title",
     "bold": true,
     "color": "yellow"
   },
   "tip": {
-    "text": "Found an ore deposit in some water? Knap out a pan and you can start pulling ore from the water!"
+    "translate": "tfc_tips.tip.panning"
   }
 }

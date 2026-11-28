@@ -1,10 +1,10 @@
 {
- "title": {
-    "text": "No more dirt huts!",
+  "title": {
+    "translate": "tfc_tips.tip.building_blocks.title",
     "bold": true,
     "color": "yellow"
   },
   "tip": {
-    "text": "Natural blocks will fall down when placed. Invest in some thatch, mud, or wood planks to get some walls up!"
+    "translate": "tfc_tips.tip.building_blocks"
   }
 }

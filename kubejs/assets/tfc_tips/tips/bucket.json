@@ -1,10 +1,10 @@
 {
- "title": {
-    "text": "THIS... is a bucket",
+  "title": {
+    "translate": "tfc_tips.tip.bucket.title",
     "bold": true,
     "color": "yellow"
   },
   "tip": {
-    "text": "Use 3 lumber to make a wooden bucket! It can transport any fluid, but it can't place source blocks."
+    "translate": "tfc_tips.tip.bucket"
   }
 }

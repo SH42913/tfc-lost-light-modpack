@@ -1,10 +1,10 @@
 {
- "title": {
-    "text": "it's RAW",
+  "title": {
+    "translate": "tfc_tips.tip.raw_rock.title",
     "bold": true,
     "color": "yellow"
   },
   "tip": {
-    "text": "You can make a rock anvil with any raw Igneous rock. To extract the block, mine all 6 sides around it."
+    "translate": "tfc_tips.tip.raw_rock"
   }
 }

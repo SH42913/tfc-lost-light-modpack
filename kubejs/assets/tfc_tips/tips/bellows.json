@@ -1,10 +1,10 @@
 {
- "title": {
-    "text": "Hot Air",
+  "title": {
+    "translate": "tfc_tips.tip.bellows.title",
     "bold": true,
     "color": "yellow"
   },
   "tip": {
-    "text": "combine planks and leather to make bellows. These can be used to increase the heat (and fuel consumption) of a fire!"
+    "translate": "tfc_tips.tip.bellows"
   }
 }
