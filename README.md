@@ -1,5 +1,7 @@
 # TFC Lost Light
 
+<p align="center"><img src="docs/cover.png" alt="TFC Lost Light cover" width="500"></p>
+
 *TerraFirmaCraft survival with the spirit of vanilla exploration.*
 
 [CurseForge](https://www.curseforge.com/minecraft/modpacks/tfc-lost-light) · [Discord](https://discord.gg/rJb8mGTg4Q)
