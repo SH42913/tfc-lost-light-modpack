@@ -7,7 +7,7 @@
     "file/Vexxed_Visuals_TFC_v1.2.7.1.zip",
     "file/TFC Ore Marker Expanded v1.1.zip",
     "file/PS Shielded - Xaero Frame 1.0.0.zip",
-    "file/Icon Xaero\u0027s 1.22.zip",
+    "file/Icon-Xaero-s-1.23.zip",
     "file/Naturalis 0.2.2 Fields of Gold [Hotfix].zip",
     "file/TerraFirmaCraft_New_Animals.zip",
     "file/Rus-For-Mods-1.20-B6.zip",
@@ -15,7 +15,11 @@
     "file/TFC_Aures_Livestock_Skins_1.0.zip",
     "file/Repurposed_Structures-Bountiful_v3.zip",
     "file/BetterVillages_Bountiful_1.20.1.zip",
-    "file/MCAR_VanillaMedieval_Universal_7.7.36-beta.3+1.21.1.zip"
+    "file/MCAR_VanillaMedieval_Universal_7.7.36-beta.3+1.21.1.zip",
+    "file/Fusion Block Transitions v1.0.3 for Minecraft 1.20-1.21.8.zip",
+    "file/Fusion Connected Blocks v1.1.0 for Minecraft 1.20-26.2.zip",
+    "file/Fusion Connected Glass v1.0.1 for Minecraft 1.20-1.21.8.zip",
+    "file/Midnighttigger\u0027s Default Connected Textures.zip"
   ],
   "default_overrides": {
     "force_compatible": true
