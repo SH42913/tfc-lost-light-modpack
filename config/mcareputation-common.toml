@@ -208,4 +208,7 @@
 	#Import a pre-Reputation world's shared Quests village scores into per-player
 	#baselines exactly once per player (spec 32.2).
 	migrateLegacyQuestsData = true
+	#Accept corpse looting and villager revival incidents from MCA: Corpses
+	#(source namespace mcacorpses). With this off its writes are refused as DISABLED.
+	enableCorpsesIntegration = true
 

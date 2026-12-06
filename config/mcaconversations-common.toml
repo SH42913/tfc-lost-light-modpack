@@ -172,8 +172,8 @@
 	chatModePublicReplies = true
 	#Append a subtle '(+2 heart)'-style suffix to lines for players who want heart-change feedback.
 	chatModeShowHeartChanges = true
-	#Chat line template: %1$s = villager name (colored), %2$s = the line. Roleplay servers may
-	#prefer e.g. "%1$s: %2$s".
+	#Chat line template: %1$s = villager name, %2$s = the line. Defaults to MCA's
+	#"%1$s: %2$s" style; vanilla player-chat servers may prefer e.g. "<%1$s> %2$s".
 	chatModeMessageFormat = "<%1$s> %2$s"
 	#Duration (game ticks) of a 'stop talking' mute per villager->player pairing (6000 = 5 min).
 	#Range: 200 ~ 72000
@@ -375,4 +375,84 @@
 [debug]
 	#Verbose logging for gossip detection and dialogue condition evaluation.
 	debugLogging = false
+
+[expressions]
+	#Villager gestures (1.8.3): short, meaning-bound animations played when a reply, greeting or
+	#farewell is actually delivered. Cosmetic only: a gesture never changes hearts, quests, needs
+	#or schedules. False sends no expression events at all; dialogue is unaffected.
+	enabled = true
+	#Who plays the gestures this mod derives.
+	#NATIVE           - Conversations' own playback (bundled clips, no Emotecraft needed). Townstead's
+	#                   own poses keep priority, and an explicit conversations_townstead_react in a
+	#                   datapack is still delegated to Townstead when the moment is public. The default.
+	#TOWNSTEAD_LEGACY - the pre-1.8.3 behaviour: derived reactions go to Townstead (public moments
+	#                   only, and never 'hurt'; private ones play nothing) and nothing plays natively.
+	#NONE             - no gestures from either.
+	#Allowed Values: NATIVE, TOWNSTEAD_LEGACY, NONE
+	backend = "NATIVE"
+	#Whether reply, greeting and farewell gestures play.
+	#FOLLOW_LEGACY_SWITCH - play them only while [townstead] reactionsEnabled is true (its default),
+	#                       so a server that switched the old reactions off is not silently
+	#                       switched back on under a new name. Set ON to choose the new gestures
+	#                       deliberately with the old switch off.
+	#ON / OFF             - decide here, regardless of the old switch.
+	#Allowed Values: FOLLOW_LEGACY_SWITCH, ON, OFF
+	outcomeExpressions = "FOLLOW_LEGACY_SWITCH"
+	#RESTRAINED keeps every gesture to the short curated variant. EXPRESSIVE lets the shipped rules
+	#pick a larger variant for warm, outgoing personalities; reserved personalities stay restrained.
+	#Allowed Values: RESTRAINED, EXPRESSIVE
+	intensity = "RESTRAINED"
+	#Greetings, farewells, gift gratitude and attention invitations may gesture. They share the
+	#per-player ambient budget below, so a walk through a village is not a parade.
+	ambientExpressions = true
+	#Minimum ticks between two reply gestures from one villager.
+	#Range: 0 ~ 1200
+	directedCooldownTicks = 40
+	#Minimum ticks between two ambient gestures from one villager.
+	#Range: 0 ~ 6000
+	ambientCooldownTicks = 120
+	#Minimum ticks between two invitation gestures from one villager toward the same player.
+	#Range: 200 ~ 24000
+	invitationCooldownTicks = 600
+	#Ambient gestures any one player may be shown per minute (1200 ticks), across all villagers.
+	#Range: 0 ~ 60
+	ambientBudgetPerMinute = 6
+	#Let one idle villager who knows a player answer an Emotecraft emote that player plays nearby:
+	#a wave with a nod or a wave back, a clap with a clap. Off by default. Needs Emotecraft on the
+	#server, which reports each emote from the player's own connection; only emotes a
+	#conversation_expressions rule names by UUID are answered, never one recognised by its name.
+	#The answer is an ambient gesture (the cooldown and budget above). Cosmetic only: it never
+	#changes hearts, quests or reputation.
+	playerEmoteResponses = false
+	#Blocks within which a villager may answer a player's emote; the villager must also see them.
+	#Range: 2 ~ 16
+	playerEmoteRadius = 8
+	#Minimum ticks between two of one player's emotes that villagers consider at all.
+	#Range: 20 ~ 1200
+	playerEmoteCooldownTicks = 100
+	#Log each started gesture (villager uuid, profile, trigger). Off by default.
+	debug = false
+
+[attention]
+	#Attention signals (1.8.3): a small icon bubble over a villager who has something new and
+	#currently reachable to talk about with this player - a continued thread, a promise come due,
+	#a new stage of a conversation, a need. Evaluated per player; nothing is sent to a player who
+	#is not eligible. False computes and sends nothing.
+	enabled = true
+	#Blocks around each player within which villagers are considered. Never changes interaction
+	#reach; clients may draw over a shorter distance.
+	#Range: 4 ~ 48
+	interestDistance = 16
+	#Default length of 'Remind me later', in game ticks (6000 = five minutes at 20 TPS). A rule
+	#may set its own. Snoozing keeps the signal new; it only hides it.
+	#Range: 200 ~ 72000
+	snoozeTicks = 6000
+	#After a matter's current line was heard, keep a quiet, non-pulsing reminder bubble while it is
+	#unresolved. Off by default: heard matters stay reachable from the conversation menu instead.
+	unresolvedReminders = false
+	#Let a villager with an eligible signal make one modest 'over here' gesture toward a nearby
+	#player who is looking their way, at most once per invitation cooldown. Shares the ambient budget.
+	invitations = true
+	#Log attention candidate decisions. Aggregate counters are always kept.
+	debug = false
 

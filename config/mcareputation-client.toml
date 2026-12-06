@@ -20,6 +20,10 @@
 	#When the screen was opened from a villager, show what that villager
 	#personally makes of you beneath the village's own view.
 	showVillagerOpinion = true
+	#Which corner of MCA's interaction screen holds the Standing button. BOTTOM_LEFT (the
+	#default) keeps it clear of MCA's villager information in the top-left corner.
+	#Allowed Values: TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT
+	reputationButtonCorner = "BOTTOM_LEFT"
 
 #What the standing screen says about your public profile. Presentation only:
 #the server records and interprets the same evidence whatever is hidden here.
