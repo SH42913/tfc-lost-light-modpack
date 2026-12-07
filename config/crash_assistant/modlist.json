@@ -2123,6 +2123,14 @@
     "curseForgeHash": 3096934868,
     "modrinthHash": "aef2c02392624f0a12475ada809366b12ac9ec52"
   },
+  "soundofrain-0.6.0.jar": {
+    "jarName": "soundofrain-0.6.0.jar",
+    "modId": "soundofrain",
+    "name": "Sound of Rain",
+    "version": "0.6.0",
+    "curseForgeHash": 263495713,
+    "modrinthHash": "5388588e5210ccbf3d42a372542e09e22545b6ee"
+  },
   "Sounds-2.2.1+1.20.1+forge.jar": {
     "jarName": "Sounds-2.2.1+1.20.1+forge.jar",
     "modId": "sounds",
