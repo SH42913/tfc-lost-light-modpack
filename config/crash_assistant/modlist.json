@@ -2371,13 +2371,13 @@
     "curseForgeHash": 1897666736,
     "modrinthHash": "0689601eb35427d6fd2aa9e70566a38525ed4f79"
   },
-  "tfc_structures-1.20.1-0.3.3.jar": {
-    "jarName": "tfc_structures-1.20.1-0.3.3.jar",
+  "tfc_structures-1.20.1-0.3.4.jar": {
+    "jarName": "tfc_structures-1.20.1-0.3.4.jar",
     "modId": "tfc_structures",
     "name": "Dynamic TFC Structures",
-    "version": "1.20.1-0.3.3",
-    "curseForgeHash": 3895782708,
-    "modrinthHash": "5c088cffa7aa5bc2050c0c56881ad68f5af7da89"
+    "version": "1.20.1-0.3.4",
+    "curseForgeHash": 2192769493,
+    "modrinthHash": "969d3ca839e3655ca4b52ec8d6e38883dbdf6074"
   },
   "tfc_support_indicator-1.0.7+mc1.20.1.jar": {
     "jarName": "tfc_support_indicator-1.0.7+mc1.20.1.jar",

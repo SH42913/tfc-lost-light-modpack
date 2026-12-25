@@ -74,7 +74,7 @@
     },
     {
       "original": "minecraft:cornflower",
-      "replacement": "tfc:plant/pickerelweed"
+      "replacement": "tfc:plant/grape_hyacinth"
     },
     {
       "original": "minecraft:lily_of_the_valley",
@@ -86,7 +86,7 @@
     },
     {
       "original": "minecraft:sunflower",
-      "replacement": "tfc:plant/calendula"
+      "replacement": "tfc:plant/hibiscus"
     },
     {
       "original": "minecraft:lilac",
@@ -98,7 +98,7 @@
     },
     {
       "original": "minecraft:peony",
-      "replacement": "tfc:plant/pulsatilla"
+      "replacement": "tfc:plant/foxglove"
     },
     {
       "original": "minecraft:grass",
@@ -135,6 +135,10 @@
     {
       "original": "minecraft:kelp",
       "replacement": "tfc:plant/leafy_kelp"
+    },
+    {
+      "original": "minecraft:kelp_plant",
+      "replacement": "tfc:plant/leafy_kelp_plant"
     },
     {
       "original": "minecraft:granite",
@@ -317,28 +321,24 @@
       "replacement": "tfc:smooth_mud_bricks"
     },
     {
-      "original": "minecraft:mud_bricks",
-      "replacement": "tfc:mud_bricks/sandy_loam"
-    },
-    {
-      "original": "minecraft:mud_brick_stairs",
-      "replacement": "tfc:mud_bricks/sandy_loam_stairs"
-    },
-    {
-      "original": "minecraft:mud_brick_slab",
-      "replacement": "tfc:mud_bricks/sandy_loam_slab"
-    },
-    {
-      "original": "minecraft:mud_brick_wall",
-      "replacement": "tfc:mud_bricks/sandy_loam_wall"
-    },
-    {
       "original": "minecraft:sugar_cane",
       "replacement": "tfc:wild_crop/sugarcane"
     },
     {
       "original": "minecraft:copper_block",
       "replacement": "tfc:metal/block/copper"
+    },
+    {
+      "original": "minecraft:cocoa",
+      "replacement": "minecraft:air"
+    },
+    {
+      "original": "minecraft:calcite",
+      "replacement": "tfc:rock/smooth/chalk"
+    },
+    {
+      "original": "minecraft:smooth_basalt",
+      "replacement": "tfc:rock/smooth/basalt"
     },
     {
       "original": "minecraft:beehive",
@@ -397,10 +397,6 @@
       "replacement": "firmaciv:wood/watercraft_frame/flat/hickory"
     },
     {
-      "original": "minecraft:cocoa",
-      "replacement": "minecraft:air"
-    },
-    {
       "original": "farmersdelight:budding_tomatoes",
       "replacement": "tfc:crop/tomato"
     },
@@ -419,14 +415,6 @@
     {
       "original": "farmersdelight:rice",
       "replacement": "tfc:crop/rice"
-    },
-    {
-      "original": "minecraft:calcite",
-      "replacement": "tfc:rock/smooth/chalk"
-    },
-    {
-      "original": "minecraft:smooth_basalt",
-      "replacement": "tfc:rock/smooth/basalt"
     },
     {
       "original": "farmersdelight:brown_mushroom_colony",
@@ -505,32 +493,7 @@
         "tfc:crop/barley",
         "tfc:crop/oat",
         "tfc:crop/rye",
-        "tfc:crop/maize",
         "tfc:crop/wheat"
-      ]
-    },
-    {
-      "original": "minecraft:azalea_leaves",
-      "perBlock": false,
-      "replacements": [
-        "tfc:wood/leaves/oak",
-        "tfc:wood/leaves/birch",
-        "tfc:wood/leaves/maple",
-        "tfc:wood/leaves/ash",
-        "tfc:wood/leaves/chestnut",
-        "tfc:wood/leaves/sycamore"
-      ]
-    },
-    {
-      "original": "minecraft:flowering_azalea_leaves",
-      "perBlock": false,
-      "replacements": [
-        "tfc:wood/leaves/oak",
-        "tfc:wood/leaves/birch",
-        "tfc:wood/leaves/maple",
-        "tfc:wood/leaves/ash",
-        "tfc:wood/leaves/chestnut",
-        "tfc:wood/leaves/sycamore"
       ]
     },
     {
@@ -539,10 +502,7 @@
       "replacements": [
         "tfc:crop/beet",
         "tfc:crop/cabbage",
-        "tfc:crop/green_bean",
-        "tfc:crop/soybean",
-        "tfc:crop/jute",
-        "tfc:crop/papyrus"
+        "tfc:crop/soybean"
       ]
     },
     {
@@ -554,8 +514,7 @@
         "tfc:crop/garlic",
         "tfc:crop/pumpkin",
         "tfc:crop/melon",
-        "tfc:crop/squash",
-        "tfc:crop/sugarcane"
+        "tfc:crop/squash"
       ]
     },
     {
@@ -563,7 +522,6 @@
       "perBlock": true,
       "replacements": [
         "tfc:crop/carrot",
-        "tfc:crop/tomato",
         "tfc:crop/yellow_bell_pepper",
         "tfc:crop/red_bell_pepper"
       ]
@@ -579,6 +537,28 @@
         "tfc:rock/magma/basalt",
         "tfc:rock/magma/andesite",
         "tfc:rock/magma/dacite"
+      ]
+    },
+    {
+      "original": "minecraft:white_bed",
+      "perBlock": true,
+      "replacements": [
+        "minecraft:white_bed",
+        "minecraft:light_gray_bed",
+        "minecraft:gray_bed",
+        "minecraft:black_bed",
+        "minecraft:brown_bed",
+        "minecraft:red_bed",
+        "minecraft:orange_bed",
+        "minecraft:yellow_bed",
+        "minecraft:lime_bed",
+        "minecraft:green_bed",
+        "minecraft:cyan_bed",
+        "minecraft:light_blue_bed",
+        "minecraft:blue_bed",
+        "minecraft:purple_bed",
+        "minecraft:magenta_bed",
+        "minecraft:pink_bed"
       ]
     },
     {
@@ -753,79 +733,11 @@
       "type": "WOOD"
     },
     {
-      "original": "minecraft:bamboo",
+      "original": "minecraft:azalea",
       "type": "WOOD"
     },
     {
-      "original": "minecraft:bamboo_block",
-      "type": "WOOD"
-    },
-    {
-      "original": "minecraft:bamboo_button",
-      "type": "WOOD"
-    },
-    {
-      "original": "minecraft:bamboo_door",
-      "type": "WOOD"
-    },
-    {
-      "original": "minecraft:bamboo_fence",
-      "type": "WOOD"
-    },
-    {
-      "original": "minecraft:bamboo_fence_gate",
-      "type": "WOOD"
-    },
-    {
-      "original": "minecraft:bamboo_hanging_sign",
-      "type": "WOOD"
-    },
-    {
-      "original": "minecraft:bamboo_mosaic",
-      "type": "WOOD"
-    },
-    {
-      "original": "minecraft:bamboo_mosaic_slab",
-      "type": "WOOD"
-    },
-    {
-      "original": "minecraft:bamboo_mosaic_stairs",
-      "type": "WOOD"
-    },
-    {
-      "original": "minecraft:bamboo_planks",
-      "type": "WOOD"
-    },
-    {
-      "original": "minecraft:bamboo_pressure_plate",
-      "type": "WOOD"
-    },
-    {
-      "original": "minecraft:bamboo_sapling",
-      "type": "WOOD"
-    },
-    {
-      "original": "minecraft:bamboo_sign",
-      "type": "WOOD"
-    },
-    {
-      "original": "minecraft:bamboo_slab",
-      "type": "WOOD"
-    },
-    {
-      "original": "minecraft:bamboo_stairs",
-      "type": "WOOD"
-    },
-    {
-      "original": "minecraft:bamboo_trapdoor",
-      "type": "WOOD"
-    },
-    {
-      "original": "minecraft:bamboo_wall_hanging_sign",
-      "type": "WOOD"
-    },
-    {
-      "original": "minecraft:bamboo_wall_sign",
+      "original": "minecraft:azalea_leaves",
       "type": "WOOD"
     },
     {
@@ -986,6 +898,10 @@
     },
     {
       "original": "minecraft:chest",
+      "type": "WOOD"
+    },
+    {
+      "original": "minecraft:chiseled_bookshelf",
       "type": "WOOD"
     },
     {
@@ -1261,6 +1177,14 @@
       "type": "SOIL"
     },
     {
+      "original": "minecraft:flowering_azalea",
+      "type": "WOOD"
+    },
+    {
+      "original": "minecraft:flowering_azalea_leaves",
+      "type": "WOOD"
+    },
+    {
       "original": "minecraft:gold_ore",
       "type": "ORE"
     },
@@ -1458,19 +1382,19 @@
     },
     {
       "original": "minecraft:mud_brick_slab",
-      "type": "BRICK"
+      "type": "SOIL"
     },
     {
       "original": "minecraft:mud_brick_stairs",
-      "type": "BRICK"
+      "type": "SOIL"
     },
     {
       "original": "minecraft:mud_brick_wall",
-      "type": "BRICK"
+      "type": "SOIL"
     },
     {
       "original": "minecraft:mud_bricks",
-      "type": "BRICK"
+      "type": "SOIL"
     },
     {
       "original": "minecraft:muddy_mangrove_roots",
@@ -1806,10 +1730,6 @@
     },
     {
       "original": "minecraft:stripped_acacia_wood",
-      "type": "WOOD"
-    },
-    {
-      "original": "minecraft:stripped_bamboo_block",
       "type": "WOOD"
     },
     {

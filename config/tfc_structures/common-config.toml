@@ -4,6 +4,7 @@ biomesTagsStructuresToLogs = false
 #Should Dynamic TFC Structures fallback to mod built-in loot tables or not
 #It will be happen if mod can't get overridden loot table from lootTablesOverrideMap of Structure
 #(eg, it will use tfc_structures:chests/desert_pyramid instead of minecraft:chests/desert_pyramid)
+#Works only when TerraFirmaCraft is installed
 fallbackToTfcStructuresLoot = false
 #Dimensions where structure blocks will be replaced
 #Empty list disables block replacements in all dimensions
@@ -22,4 +23,7 @@ defaultEmptyChestLootTable = "lost_light:chest/pretty_simple_chest"
 #Eg, you can use "datapacks" name to load all datapacks from that folder
 #Be cautious, all datapacks in this folder will always be loaded
 datapacksFolder = "tfc_structures_datapacks"
+#Should lootTablesOverrideMap and fallbackToTfcStructuresLoot be applied to all structure containers
+#If false, loot tables will be overridden only for containers that were replaced by preset
+overrideLootTablesForAllBlocks = true
 
