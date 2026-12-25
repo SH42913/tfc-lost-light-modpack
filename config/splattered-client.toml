@@ -8,4 +8,12 @@ mild = false
 cachedGore = true
 #Entities that never bleed. Entity IDs like "minecraft:zombie", or "modid:*" for a whole mod
 blacklist = []
+#Enables the body parts, disable to just have the blood feature
+gibs = true
+#Seconds for blood stains, pools and footprints to dry and disappear
+#Range: 1 ~ 3600
+stainLifetimeSeconds = 360
+#Maximum seconds for new body parts and chunks. At 21 they keep their natural lifetimes.
+#Range: 1 ~ 21
+gibLifetimeSeconds = 21
 

@@ -12,6 +12,22 @@
 		"//": "The colour index value used for the max level symbol. Possible values; 0: black, 1: dark_blue, 2: dark_green, 3: dark_aqua, 4: dark_red, 5: dark_purple, 6: gold, 7: gray, 8: dark_gray, 9: blue, 10: green, 11: aqua, 12: red, 13: light_purple, 14: yellow, 15: white min: 0, max: 15",
 		"value": 6
 	},
+	"aboveMaxLevelSymbol": {
+		"//": "The symbol used when an enchantment is above its maximum level.",
+		"value": "⭐"
+	},
+	"aboveMaxLevelSymbolColourIndex": {
+		"//": "The colour index value used for the above max level symbol. Uses the same values as maxLevelSymbolColourIndex, by default 13: light_purple. min: 0, max: 15",
+		"value": 13
+	},
+	"showSymbolOnSingleLevelEnchantments": {
+		"//": "Whether the max level symbol is shown on enchantments with only one level, such as Mending.",
+		"value": true
+	},
+	"showSymbolOnCurses": {
+		"//": "Whether the symbol is shown on curses.",
+		"value": true
+	},
 	"showSymbolInItemTooltip": {
 		"//": "Whether the max level symbol should be shown in the tooltip when hovering over an item.",
 		"value": true

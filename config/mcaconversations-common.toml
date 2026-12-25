@@ -35,6 +35,12 @@
 	#legacy one-line result and returns to its category, exactly as in 1.0.0. Turning this
 	#off never leaves an empty page: each starter carries an explicit legacy fallback result.
 	enableBranching = true
+	#Keep the Conversations GUI open after clicking native MCA dialogue buttons
+	#(Chat, Rumors, Tell joke, Tell story, Hug, Flirt, Kiss, Apologize, Rock Paper Scissors, etc.)
+	#and non-screen-switching actions/work buttons, displaying the villager's response inside
+	#the Conversations GUI instead of closing out to chat. Trade, Inventory, and deliberate
+	#exits (Esc/Close) still close or switch screens as expected.
+	keepDialogueGuiOpen = true
 
 [gift]
 	#Most recent gifts remembered per player (oldest dropped first).
@@ -356,6 +362,11 @@
 	#Log why each scene was chosen: candidate counts, every non-zero score term, the
 	#rejected finalists and the decisive reason each was dropped. Verbose; for authoring.
 	debugDirector = false
+	#When true, if a third-party datapack fails validation during initial server startup
+	#(before any good bundle has ever committed), quarantine only the offending external
+	#pack(s) and boot with the bundled and remaining valid packs instead of disabling
+	#all dialogue content until /reload.
+	firstLoadGracefulFallback = true
 
 [history]
 	#Persist typed episodes, shared threads, trackable commitments, player claims and social
@@ -455,4 +466,160 @@
 	invitations = true
 	#Log attention candidate decisions. Aggregate counters are always kept.
 	debug = false
+
+[mobcompat]
+	#Master switch for deep MCA: Mob Compatibility integration (requires optional mod mcamobcompat).
+	#Gives Illagers, Witches, Ribbits, Dwarves, Goblins, Kobolds, Sea Dwellers, Wandering Traders,
+	#Arcane Wizards, Guards, Recruits, and Workers authentic species voices, topics, mannerisms,
+	#and behavioral tendencies. When false, MobCompat proxies behave like standard villagers.
+	enabled = true
+	#Remap chat-mode greetings, farewells, insults, and reactions to species- and role-specific lines.
+	speciesVoices = true
+	#Wrap selected non-species dialogue lines in subtle, register-aware species mannerisms.
+	speciesMannerisms = true
+	#Enable the dedicated MobCompat species conversation category and multi-scene species topics.
+	speciesTopics = true
+	#Apply species behavioral tendencies (greeting cadence, reply latency, disposition scaling, gesture restraint).
+	speciesBehavior = true
+	#Use species- and role-aware root dialogue greetings when opening MCA interaction screens.
+	rootGreetings = true
+	#Enable contextual surrender dialogue, in-dialogue redemption, and betrayal/redemption speech for MobCompat 0.4.1+.
+	surrenderDialogue = true
+	#Seed village gossip and trigger nearby villager witness reactions/opinions when outlaws surrender, betray truce, or redeem.
+	surrenderGossip = true
+	#Record lasting MCA, SocialMemory, Relationship, Disposition, and Emotion memories from MobCompat surrender and redemption encounters.
+	surrenderMemories = true
+	#Enable Fantasy Knights & Factions (villagerpatrols) dialogue topics when MobCompat bridges them.
+	fantasyFactionsTopics = true
+	#Enable Millager (Village Defenders) dialogue topics when MobCompat bridges them.
+	millagerTopics = true
+	#Enable Fantasy Knights & Factions (villagerpatrols) voice pools and root greetings.
+	fantasyFactionsVoices = true
+	#Enable Millager (Village Defenders) voice pools and root greetings.
+	millagerVoices = true
+	#Optional list of native entity type IDs (e.g. 'villagerpatrols:orc', 'millager:breacher') excluded from Conversations MobCompat profiles and topics.
+	excludedActorTypes = []
+
+[heartstead]
+	#Master switch for deep optional Heartstead (mod id 'pueblovivo') integration.
+	#When false or when Heartstead is absent, Conversations runs completely standalone.
+	enabled = true
+	#Synchronize Heartstead villager needs (hunger, energy, social, fun, comfort) and moodlets
+	#into Conversations emotions and dialogue context, respecting Townstead ownership when loaded.
+	needsSync = true
+	#Allow meaningful conversation responses to apply bounded Heartstead moodlets and reactions.
+	#Never refills physical hunger or energy through dialogue.
+	moodWriteback = true
+	#Enrich villager voice, initiative, and outing affinity from Heartstead tastes, skills, and chronotype
+	#without altering existing Conversations PersonalityVector seeds.
+	personalityFacets = true
+	#Expose Heartstead NPC friendships, rivalries, crushes, and conflicts in Conversations social graphs
+	#without duplicating MCA hearts.
+	relationshipSync = true
+	#Ingest verified Heartstead life events (meals, outings, favors, pets, settlement milestones) into
+	#Living Histories, Social Memories, and village gossip with deduplication.
+	memoryIngest = true
+	#Respect Heartstead schedules, active tasks, and urgent needs during initiative checks and dialogue.
+	scheduleAwareness = true
+	#Enable shared Heartstead-backed invitations and outings (dining out, fishing, strolls, zoo, pets, dates).
+	activitiesAndInvitations = true
+	#Coordinate Heartstead autonomous NPC encounters and plaza gatherings with Conversations group dialogue
+	#and prevent overlapping autonomous social triggers.
+	npcGroupCoordination = true
+	#Expose Heartstead restaurants, cafes, bakeries, taverns, sushi spots, reviews, and chef roles in dialogue.
+	businessesEnabled = true
+	#Expose Heartstead pet care, village pets, and zoo habitats/stars in dialogue and outings.
+	petsZooEnabled = true
+	#Expose Heartstead living house levels, village rank tiers, and clan identity in dialogue and gossip.
+	settlementsEnabled = true
+	#Integrate Heartstead villager favors (offer, accept, progress, complete, abandon) with dialogue and
+	#coordinate cleanly with MCA: Quests without duplicating rewards.
+	questsEnabled = true
+	#Expose Heartstead RPG combat classes, skills, soldier status, and troop orders in dialogue and respect active combat.
+	rpgEnabled = true
+	#Prevent Heartstead Talk.onChat from double-replying or double-awarding hearts on messages already handled by Chat Mode.
+	chatDeduplication = true
+	#Deduplicate gift memories and provenance when both Heartstead Gifts and Conversations record an accepted gift.
+	giftDeduplication = true
+	#Provider authority when both Townstead and Heartstead are installed:
+	#  AUTO              - Townstead owns hunger/fatigue/thirst/temp/shift; Heartstead owns social/fun/comfort/activities.
+	#  PREFER_TOWNSTEAD  - Prefer Townstead for all overlapping physiological/schedule state.
+	#  PREFER_HEARTSTEAD - Prefer Heartstead views where both mods expose data.
+	#  SEPARATE          - Surface non-conflicting summaries from both without cross-suppression.
+	#Allowed Values: AUTO, PREFER_TOWNSTEAD, PREFER_HEARTSTEAD, SEPARATE
+	townsteadPolicy = "AUTO"
+	#Maximum loaded villagers inspected per bounded Heartstead ingestion sweep step.
+	#Range: 4 ~ 64
+	sweepBatchSize = 16
+	#Minimum ticks between server-side Heartstead social/moodlet dialogue mutations per pair.
+	#Range: 200 ~ 24000
+	actionCooldownTicks = 2400
+	#Minimum ticks between moodlet writebacks from Conversations onto the same villager.
+	#Range: 200 ~ 24000
+	moodletCooldownTicks = 2400
+	#Scaling factor for Heartstead-driven social initiatives and outing suggestions.
+	#Range: 0.0 ~ 2.0
+	autonomousFrequencyScale = 1.0
+	#Verbose diagnostics for Heartstead binding, caching, and event ingestion.
+	debugLogging = false
+
+[romantic_expansion]
+	#Master switch for optional MCA: Romantic Expansion (mcaromanticexpansion) integration.
+	#When false or when mcaromanticexpansion is absent, romantic player-to-player dialogue,
+	#confidant follow-ups, and UI/camera coordination stay cleanly inactive.
+	enabled = true
+	#Enable villager dialogue branches reacting to confirmed player-to-player engagement,
+	#weddings, shared umbrella walks, family news, and separation.
+	dialogueTopics = true
+	#Allow trusted villagers to remember disclosures privately (listening vs advice preference,
+	#wedding follow-up, and rainy-day shared-umbrella recall) without public gossip leaks.
+	confidantMemory = true
+	#Suppress NPC proactive initiatives toward players currently sharing an umbrella or
+	#participating in a Romantic Expansion carry interaction.
+	quietDuringPairedActivity = true
+	#Verbose diagnostics for Romantic Expansion binding, event verification, and reconciliation.
+	debugLogging = false
+
+[social_expansion]
+	#Master switch for optional MCA Social Expansion (mcasocial) integration.
+	#When false or when mcasocial is absent, remote contact continuity, conflict steps,
+	#and contextual contact routing stay inactive and mcasocial runs untouched.
+	enabled = true
+	#Surface completed remote exchanges, reunions, reconciliation check-ins, and discovered
+	#preferences inside in-person Conversations topics without bypassing discovery or deletion rules.
+	dialogueContinuity = true
+	#Allow in-person Conversations dialogue to acknowledge Social Expansion tension and delegate
+	#apology/reconciliation attempts once through mcasocial's own validated handlers.
+	conflictIntegration = true
+	#Allow one validated contextual shortcut to open a live Social Expansion contact screen
+	#only when the player holds a required social device and the contact is active.
+	contextualContactRoute = true
+	#Server ticks between bounded online-player sweeps checking mcasocial completed exchanges,
+	#reconciliation moments, death archival, and deleted/forgotten contacts.
+	#Range: 20 ~ 200
+	syncIntervalTicks = 40
+	#Verbose diagnostics for Social Expansion binding, event ingestion, and deletion purges.
+	debugLogging = false
+
+[vampirism]
+	#Master switch for optional Vampirism integration (factions, village control, native NPC dialogue, and topics).
+	#When false or when Vampirism is absent, Vampirism-specific dialogue and hooks are disabled cleanly.
+	enabled = true
+	#Enable Vampirism-gated conversation topics, scenes, and Chat Mode intents on eligible MCA villagers.
+	topicsEnabled = true
+	#Allow scoped native conversation dialogue with eligible non-MCA Vampirism Hunters and Vampires when no MCA or Townstead flow owns them.
+	nativeNpcDialogueEnabled = true
+	#Verbose diagnostics for Vampirism binding, snapshot resolution, and native NPC dialogue.
+	debugLogging = false
+
+[werewolves]
+	#Master switch for optional Werewolves integration (forms, full-moon awareness, native NPC dialogue, and topics).
+	#When false or when Werewolves is absent, Werewolves-specific dialogue and hooks are disabled cleanly.
+	enabled = true
+	#Enable Werewolves-gated conversation topics, scenes, and Chat Mode intents on eligible MCA villagers.
+	topicsEnabled = true
+	#Allow scoped native conversation dialogue with eligible non-MCA human-form Werewolves when no MCA or Townstead flow owns them.
+	nativeNpcDialogueEnabled = true
+	#Verbose diagnostics for Werewolves binding, form checks, and native NPC dialogue.
+	debugLogging = false
 
