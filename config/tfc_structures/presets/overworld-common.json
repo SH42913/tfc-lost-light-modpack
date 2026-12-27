@@ -423,6 +423,74 @@
     {
       "original": "farmersdelight:red_mushroom_colony",
       "replacement": "farmerstfc:red_mushroom_bunch"
+    },
+    {
+      "original": "minecraft:glass_pane",
+      "replacement": "diagonalwindows:minecraft/glass_pane"
+    },
+    {
+      "original": "minecraft:white_stained_glass_pane",
+      "replacement": "diagonalwindows:minecraft/white_stained_glass_pane"
+    },
+    {
+      "original": "minecraft:orange_stained_glass_pane",
+      "replacement": "diagonalwindows:minecraft/orange_stained_glass_pane"
+    },
+    {
+      "original": "minecraft:magenta_stained_glass_pane",
+      "replacement": "diagonalwindows:minecraft/magenta_stained_glass_pane"
+    },
+    {
+      "original": "minecraft:light_blue_stained_glass_pane",
+      "replacement": "diagonalwindows:minecraft/light_blue_stained_glass_pane"
+    },
+    {
+      "original": "minecraft:yellow_stained_glass_pane",
+      "replacement": "diagonalwindows:minecraft/yellow_stained_glass_pane"
+    },
+    {
+      "original": "minecraft:lime_stained_glass_pane",
+      "replacement": "diagonalwindows:minecraft/lime_stained_glass_pane"
+    },
+    {
+      "original": "minecraft:pink_stained_glass_pane",
+      "replacement": "diagonalwindows:minecraft/pink_stained_glass_pane"
+    },
+    {
+      "original": "minecraft:gray_stained_glass_pane",
+      "replacement": "diagonalwindows:minecraft/gray_stained_glass_pane"
+    },
+    {
+      "original": "minecraft:light_gray_stained_glass_pane",
+      "replacement": "diagonalwindows:minecraft/light_gray_stained_glass_pane"
+    },
+    {
+      "original": "minecraft:cyan_stained_glass_pane",
+      "replacement": "diagonalwindows:minecraft/cyan_stained_glass_pane"
+    },
+    {
+      "original": "minecraft:purple_stained_glass_pane",
+      "replacement": "diagonalwindows:minecraft/purple_stained_glass_pane"
+    },
+    {
+      "original": "minecraft:blue_stained_glass_pane",
+      "replacement": "diagonalwindows:minecraft/blue_stained_glass_pane"
+    },
+    {
+      "original": "minecraft:brown_stained_glass_pane",
+      "replacement": "diagonalwindows:minecraft/brown_stained_glass_pane"
+    },
+    {
+      "original": "minecraft:green_stained_glass_pane",
+      "replacement": "diagonalwindows:minecraft/green_stained_glass_pane"
+    },
+    {
+      "original": "minecraft:red_stained_glass_pane",
+      "replacement": "diagonalwindows:minecraft/red_stained_glass_pane"
+    },
+    {
+      "original": "minecraft:black_stained_glass_pane",
+      "replacement": "diagonalwindows:minecraft/black_stained_glass_pane"
     }
   ],
   "randomReplacements": [
