@@ -19,6 +19,7 @@ ServerEvents.recipes(event => {
     event.remove({id: "minecraft:leather"})
     event.remove({id: "minecraft:crossbow"})
     event.remove({id: "minecraft:fletching_table"})
+    event.remove({id: "minecraft:pumpkin_pie"})
 
     // event.remove({
     //     mod: "minecraft",
